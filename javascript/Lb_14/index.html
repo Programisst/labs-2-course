@@ -1,0 +1,2235 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Лабораторная работа 14. DOM</title>
+</head>
+<body>
+<h1>Лабораторная работа 14. DOM</h1>
+<p>Результаты выводятся в консоль браузера (F12 → Console).</p>
+<p>Ниже — элементы для заданий, где нужно нажать кнопку или что-то ввести. Результат тоже в консоли.</p>
+
+<h3>1. Основы работы с DOM в JavaScript — Задание 1</h3>
+>
+<div data-demo="basis-intro-1">
+<p>Эта страница и есть пример такой структуры:
+разметка выше, скрипт ниже.</p>
+</div>
+
+<h3>2. Получение DOM элемента в JavaScript — Задание 1</h3>
+>
+<div data-demo="basis-element-getting-1">
+<p id="elem1">1</p>
+<p id="elem2">2</p>
+<p id="elem3">3</p>
+</div>
+
+<h3>3. Сложные селекторы DOM элемента в JavaScript — Задание 1</h3>
+>
+<div data-demo="basis-element-getting-advanced-selectors-1">
+<div id="block">
+	<p>1</p>
+	<p>2</p>
+</div>
+</div>
+
+<h3>3. Сложные селекторы DOM элемента в JavaScript — Задание 2</h3>
+>
+<div data-demo="basis-element-getting-advanced-selectors-2">
+<div class="block">
+	<p>1</p>
+	<p>2</p>
+</div>
+</div>
+
+<h3>3. Сложные селекторы DOM элемента в JavaScript — Задание 3</h3>
+>
+<div data-demo="basis-element-getting-advanced-selectors-3">
+<p class="www">text 1</p>
+<p class="www">text 2</p>
+</div>
+
+<h3>4. Привязывание обработчиков к элементам в JavaScript — Задание 1</h3>
+>
+<div data-demo="basis-events-handlers-binding-1">
+<input id="button1" type="submit" value="Кнопка 1">
+<input id="button2" type="submit" value="Кнопка 2">
+<input id="button3" type="submit" value="Кнопка 3">
+</div>
+
+<h3>5. Именованные обработчики событий в JavaScript — Задание 1</h3>
+>
+<div data-demo="basis-named-event-handlers-1">
+<input id="button1" type="submit" value="button1">
+<input id="button2" type="submit" value="button2">
+</div>
+
+<h3>6. Один обработчик ко многим элементам в JavaScript — Задание 1</h3>
+>
+<div data-demo="basis-many-elements-handler-1">
+<p id="elem1">text 1</p>
+<p id="elem2">text 2</p>
+<p id="elem3">text 3</p>
+<p id="elem4">text 4</p>
+<p id="elem5">text 5</p>
+</div>
+
+<h3>7. Несколько обработчиков одного события в JavaScript — Задание 1</h3>
+>
+<div data-demo="basis-several-handlers-1">
+<p id="elem">Щёлкните по этому тексту</p>
+</div>
+
+<h3>8. Обработчики разных событий в JavaScript — Задание 1</h3>
+>
+<div data-demo="basis-different-events-handlers-1">
+<input id="btn" type="submit" value="Кликните дважды">
+</div>
+
+<h3>8. Обработчики разных событий в JavaScript — Задание 2</h3>
+>
+<div data-demo="basis-different-events-handlers-2">
+<input id="btn" type="submit" value="Наведите курсор">
+</div>
+
+<h3>8. Обработчики разных событий в JavaScript — Задание 3</h3>
+>
+<div data-demo="basis-different-events-handlers-3">
+<input id="btn" type="submit" value="Наведите и уберите курсор">
+</div>
+
+<h3>8. Обработчики разных событий в JavaScript — Задание 4</h3>
+>
+<div data-demo="basis-different-events-handlers-4">
+<input id="btn" type="submit" value="Наведите и уберите курсор">
+</div>
+
+<h3>9. Работа с текстом элементов на JavaScript — Задание 1</h3>
+>
+<div data-demo="basis-element-text-1">
+<p id="elem">Текст абзаца</p>
+<input id="btn" type="submit" value="Прочитать текст">
+</div>
+
+<h3>9. Работа с текстом элементов на JavaScript — Задание 2</h3>
+>
+<div data-demo="basis-element-text-2">
+<p id="elem">Старый текст</p>
+<input id="btn" type="submit" value="Записать новый текст">
+</div>
+
+<h3>9. Работа с текстом элементов на JavaScript — Задание 3</h3>
+>
+<div data-demo="basis-element-text-3">
+<p id="elem1">10</p>
+<p id="elem2">20</p>
+<input id="btn" type="submit" value="Найти сумму">
+</div>
+
+<h3>9. Работа с текстом элементов на JavaScript — Задание 4</h3>
+>
+<div data-demo="basis-element-text-4">
+<p id="elem1">1</p>
+<p id="elem2">2</p>
+<p id="elem3">3</p>
+<div id="result">здесь появится сумма</div>
+<input id="btn" type="submit" value="Посчитать">
+</div>
+
+<h3>9. Работа с текстом элементов на JavaScript — Задание 5</h3>
+>
+<div data-demo="basis-element-text-5">
+<p id="elem">1</p>
+<input id="btn" type="submit" value="Прибавить единицу">
+</div>
+
+<h3>9. Работа с текстом элементов на JavaScript — Задание 6</h3>
+>
+<div data-demo="basis-element-text-6">
+<p id="elem">текст</p>
+<input id="btn" type="submit" value="Добавить восклицательный знак">
+</div>
+
+<h3>10. Работа с HTML кодом элементов на JavaScript — Задание 1</h3>
+>
+<div data-demo="basis-element-html-1">
+<p id="elem">текст с <b>жирным</b> словом</p>
+<input id="btn" type="submit" value="Прочитать HTML">
+</div>
+
+<h3>10. Работа с HTML кодом элементов на JavaScript — Задание 2</h3>
+>
+<div data-demo="basis-element-html-2">
+<p id="elem">обычный текст</p>
+<input id="btn" type="submit" value="Сделать жирным">
+</div>
+
+<h3>11. Атрибуты тегов как свойства в JavaScript — Задание 1</h3>
+>
+<div data-demo="basis-attributes-via-properties-1">
+<input id="elem" type="email">
+<input id="btn" type="submit" value="Показать type">
+</div>
+
+<h3>11. Атрибуты тегов как свойства в JavaScript — Задание 2</h3>
+>
+<div data-demo="basis-attributes-via-properties-2">
+<input id="elem" type="email">
+<input id="btn" type="submit" value="Сменить type">
+</div>
+
+<h3>11. Атрибуты тегов как свойства в JavaScript — Задание 3</h3>
+>
+<div data-demo="basis-attributes-via-properties-3">
+<a id="link" href="https://code.mu">ссылка</a>
+<p id="res">здесь появится адрес</p>
+<input id="btn" type="submit" value="Показать href">
+</div>
+
+<h3>11. Атрибуты тегов как свойства в JavaScript — Задание 4</h3>
+>
+<div data-demo="basis-attributes-via-properties-4">
+<a id="link" href="https://code.mu">ссылка</a>
+<br>
+<input id="btn" type="submit" value="Дописать адрес">
+</div>
+
+<h3>11. Атрибуты тегов как свойства в JavaScript — Задание 5</h3>
+>
+<div data-demo="basis-attributes-via-properties-5">
+<img id="img" src="img-1.png" width="150" alt="картинка">
+<p id="res">здесь появится путь</p>
+<input id="btn" type="submit" value="Показать src">
+</div>
+
+<h3>11. Атрибуты тегов как свойства в JavaScript — Задание 6</h3>
+>
+<div data-demo="basis-attributes-via-properties-6">
+<img id="img" src="img-1.png" width="150" alt="картинка">
+<br>
+<input id="btn" type="submit" value="Ширина 300">
+</div>
+
+<h3>11. Атрибуты тегов как свойства в JavaScript — Задание 7</h3>
+>
+<div data-demo="basis-attributes-via-properties-7">
+<img id="img" src="img-1.png" width="100" alt="картинка">
+<br>
+<input id="btn" type="submit" value="Увеличить вдвое">
+</div>
+
+<h3>11. Атрибуты тегов как свойства в JavaScript — Задание 8</h3>
+>
+<div data-demo="basis-attributes-via-properties-8">
+<img id="img" src="img-1.png" width="150" alt="картинка">
+<br>
+<input id="b1" type="submit" value="Первая картинка">
+<input id="b2" type="submit" value="Вторая картинка">
+</div>
+
+<h3>12. Работа с текстовыми полями в JavaScript — Задание 1</h3>
+>
+<div data-demo="basis-text-fields-1">
+<input id="inp">
+<input id="btn" type="submit" value="Записать текст">
+</div>
+
+<h3>12. Работа с текстовыми полями в JavaScript — Задание 2</h3>
+>
+<div data-demo="basis-text-fields-2">
+<input id="inp" value="введите текст">
+<p id="res">здесь появится текст</p>
+<input id="btn" type="submit" value="Перенести">
+</div>
+
+<h3>12. Работа с текстовыми полями в JavaScript — Задание 3</h3>
+>
+<div data-demo="basis-text-fields-3">
+<input id="inp1" value="5">
+<input id="inp2">
+<input id="btn" type="submit" value="Возвести в квадрат">
+</div>
+
+<h3>12. Работа с текстовыми полями в JavaScript — Задание 4</h3>
+>
+<div data-demo="basis-text-fields-4">
+<input id="inp1" value="первый">
+<input id="inp2" value="второй">
+<input id="btn" type="submit" value="Поменять местами">
+</div>
+
+<h3>12. Работа с текстовыми полями в JavaScript — Задание 5</h3>
+>
+<div data-demo="basis-text-fields-5">
+<input type="text" value="1">
+<input type="text" value="2">
+<input type="text" value="3">
+<input type="text" value="4">
+<input type="text" value="5">
+<p id="res">здесь появится среднее</p>
+<input id="btn" type="submit" value="Посчитать">
+</div>
+
+<h3>13. Фокус текстовых полей в JavaScript — Задание 1</h3>
+>
+<div data-demo="basis-text-fields-focus-1">
+<input id="inp">
+</div>
+
+<h3>13. Фокус текстовых полей в JavaScript — Задание 2</h3>
+>
+<div data-demo="basis-text-fields-focus-2">
+<input id="inp" value="5">
+</div>
+
+<h3>13. Фокус текстовых полей в JavaScript — Задание 3</h3>
+>
+<div data-demo="basis-text-fields-focus-3">
+<input id="inp" value="начальный текст">
+</div>
+
+<h3>14. Исключения при работе с атрибутами в JavaScript — Задание 1</h3>
+>
+<div data-demo="basis-exception-attributes-1">
+<div id="elem" class="content no-gap">див</div>
+<input id="btn" type="submit" value="Показать классы">
+</div>
+
+<h3>14. Исключения при работе с атрибутами в JavaScript — Задание 2</h3>
+>
+<div data-demo="basis-exception-attributes-2">
+<div id="elem">див</div>
+<input id="btn" type="submit" value="Задать класс">
+</div>
+
+<h3>14. Исключения при работе с атрибутами в JavaScript — Задание 3</h3>
+>
+<div data-demo="basis-exception-attributes-3">
+<div id="elem" class="aaa bbb ccc">див</div>
+<input id="btn" type="submit" value="Получить массив классов">
+</div>
+
+<h3>15. Цепочки методов и свойств в JavaScript — Задание 1</h3>
+>
+<div data-demo="basis-chaining-1">
+<img id="image" src="img-1.png" width="150" alt="картинка">
+</div>
+
+<h3>16. Преимущества и недостатки цепочек в JavaScript — Задание 1</h3>
+>
+<div data-demo="basis-chaining-advantages-1">
+<img id="image" src="img-1.png" width="300" height="200" alt="картинка">
+</div>
+
+<h3>17. Объект this в JavaScript — Задание 1</h3>
+>
+<div data-demo="basis-this-1">
+<input id="inp">
+</div>
+
+<h3>17. Объект this в JavaScript — Задание 2</h3>
+>
+<div data-demo="basis-this-2">
+<input id="btn" type="submit" value="1">
+</div>
+
+<h3>18. Преимущество this в JavaScript — Задание 1</h3>
+>
+<div data-demo="basis-this-advantage-1">
+<p>текст 1</p>
+<p>текст 2</p>
+<p>текст 3</p>
+</div>
+
+<h3>18. Преимущество this в JavaScript — Задание 2</h3>
+>
+<div data-demo="basis-this-advantage-2">
+<input value="2">
+<input value="3">
+<input value="4">
+</div>
+
+<h3>19. Получение группы элементов в JavaScript — Задание 1</h3>
+>
+<div data-demo="basis-elements-group-getting-1">
+<p>абзац 1</p>
+<p>абзац 2</p>
+<p>абзац 3</p>
+<input id="btn" type="submit" value="Задать текст">
+</div>
+
+<h3>19. Получение группы элементов в JavaScript — Задание 2</h3>
+>
+<div data-demo="basis-elements-group-getting-2">
+<p>абзац</p>
+<p>абзац</p>
+<p>абзац</p>
+<input id="btn" type="submit" value="Добавить номера">
+</div>
+
+<h3>19. Получение группы элементов в JavaScript — Задание 3</h3>
+>
+<div data-demo="basis-elements-group-getting-3">
+<input type="text" value="10">
+<input type="text" value="20">
+<input type="text" value="30">
+<p id="res">здесь появится сумма</p>
+<input id="btn" type="submit" value="Посчитать">
+</div>
+
+<h3>20. Добавление обработчиков в цикле в JavaScript — Задание 1</h3>
+>
+<div data-demo="basis-loop-named-handlers-1">
+<input value="1">
+<input value="2">
+<input value="3">
+</div>
+
+<h3>20. Добавление обработчиков в цикле в JavaScript — Задание 2</h3>
+>
+<div data-demo="basis-loop-named-handlers-2">
+<p>2</p>
+<p>3</p>
+<p>4</p>
+</div>
+
+<h3>21. Добавление анонимных обработчиков в цикле в JavaScript — Задание 1</h3>
+>
+<div data-demo="basis-loop-anonymous-handlers-1">
+<div>1</div>
+<div>2</div>
+<div>3</div>
+</div>
+
+<h3>22. Отвязывание событий в JavaScript — Задание 1</h3>
+>
+<div data-demo="basis-handlers-unbinding-1">
+<a id="link" href="https://code.mu">ссылка</a>
+<br>
+<input id="btn" type="submit" value="Дописать адрес">
+</div>
+
+<h3>22. Отвязывание событий в JavaScript — Задание 2</h3>
+>
+<div data-demo="basis-handlers-unbinding-2">
+<input id="btn" type="submit" value="1">
+</div>
+
+<h3>23. Отвязывание обработчиков событий в цикле в JavaScript — Задание 1</h3>
+>
+<div data-demo="basis-loop-handlers-unbinding-1">
+<p>текст 1</p>
+<p>текст 2</p>
+<p>текст 3</p>
+</div>
+
+<h3>24. Отвязывание анонимных функций в JavaScript — Задание 1</h3>
+>
+<div data-demo="basis-anonymous-handlers-unbinding-1">
+<ul>
+	<li>1</li>
+	<li>2</li>
+	<li>3</li>
+</ul>
+</div>
+
+<h3>24. Отвязывание анонимных функций в JavaScript — Задание 2</h3>
+>
+<div data-demo="basis-anonymous-handlers-unbinding-2">
+<ul>
+	<li>1</li>
+	<li>2</li>
+	<li>3</li>
+</ul>
+</div>
+
+<h3>24. Отвязывание анонимных функций в JavaScript — Задание 3</h3>
+>
+<div data-demo="basis-anonymous-handlers-unbinding-3">
+<ul>
+	<li>1</li>
+	<li>8</li>
+	<li>9</li>
+</ul>
+</div>
+
+<h3>25. Советы по написанию кода на примере DOM в JavaScript — Задание 1</h3>
+>
+<div data-demo="basis-coding-1">
+<ul>
+	<li>2000</li>
+	<li>2004</li>
+	<li>2021</li>
+	<li>2022</li>
+	<li>2025</li>
+	<li>2031</li>
+</ul>
+</div>
+
+<h3>26. Поиск ошибок в коде с DOM в JavaScript — Задание 1</h3>
+>
+<div data-demo="basis-mistakes-1">
+<p>1</p>
+<p>2</p>
+<p>3</p>
+</div>
+
+<h3>26. Поиск ошибок в коде с DOM в JavaScript — Задание 2</h3>
+>
+<div data-demo="basis-mistakes-2">
+<p>1</p>
+<p>2</p>
+<p>3</p>
+</div>
+
+<h3>26. Поиск ошибок в коде с DOM в JavaScript — Задание 3</h3>
+>
+<div data-demo="basis-mistakes-3">
+<p>text</p>
+<button>click</button>
+</div>
+
+<h3>26. Поиск ошибок в коде с DOM в JavaScript — Задание 4</h3>
+>
+<div data-demo="basis-mistakes-4">
+<p>1</p>
+<p>2</p>
+<p>3</p>
+<button>click</button>
+</div>
+
+<h3>26. Поиск ошибок в коде с DOM в JavaScript — Задание 5</h3>
+>
+<div data-demo="basis-mistakes-5">
+<p>1</p>
+<p>2</p>
+<p>3</p>
+</div>
+
+<h3>26. Поиск ошибок в коде с DOM в JavaScript — Задание 6</h3>
+>
+<div data-demo="basis-mistakes-6">
+<p>text1</p>
+<p>text2</p>
+<p>text3</p>
+<button>click</button>
+</div>
+
+<h3>26. Поиск ошибок в коде с DOM в JavaScript — Задание 7</h3>
+>
+<div data-demo="basis-mistakes-7">
+<p>1</p>
+<p>2</p>
+<p>3</p>
+<button>click</button>
+</div>
+
+<h3>26. Поиск ошибок в коде с DOM в JavaScript — Задание 8</h3>
+>
+<div data-demo="basis-mistakes-8">
+<input value="1">
+<input value="2">
+<input value="3">
+<button>click</button>
+</div>
+
+<h3>26. Поиск ошибок в коде с DOM в JavaScript — Задание 9</h3>
+>
+<div data-demo="basis-mistakes-9">
+<input id="inp1" value="2">
+<input id="inp2" value="3">
+<input id="inp3">
+<button id="btn">click</button>
+</div>
+
+<h3>26. Поиск ошибок в коде с DOM в JavaScript — Задание 10</h3>
+>
+<div data-demo="basis-mistakes-10">
+<input id="inp1" value="2">
+<input id="inp2" value="3">
+<p id="res"></p>
+<button id="btn">click</button>
+</div>
+
+<h3>26. Поиск ошибок в коде с DOM в JavaScript — Задание 11</h3>
+>
+<div data-demo="basis-mistakes-11">
+<input data-text="text1" value="text1">
+<input data-text="text2" value="другое">
+<input data-text="text3" value="text3">
+<button id="btn">click</button>
+</div>
+
+<h3>26. Поиск ошибок в коде с DOM в JavaScript — Задание 12</h3>
+>
+<div data-demo="basis-mistakes-12">
+<input value="text1">
+<input value="другое">
+<input value="text3">
+<button id="btn">click</button>
+</div>
+
+<h3>26. Поиск ошибок в коде с DOM в JavaScript — Задание 13</h3>
+>
+<div data-demo="basis-mistakes-13">
+<input value="1">
+<input value="2">
+<input value="3">
+<button id="btn">click</button>
+</div>
+
+<h3>26. Поиск ошибок в коде с DOM в JavaScript — Задание 14</h3>
+>
+<div data-demo="basis-mistakes-14">
+<input id="inp1" value="2">
+<input id="inp2" value="3">
+<input id="inp3">
+<button id="btn">click</button>
+</div>
+
+<h3>26. Поиск ошибок в коде с DOM в JavaScript — Задание 15</h3>
+>
+<div data-demo="basis-mistakes-15">
+<input id="inp" value="12345">
+</div>
+
+<h3>27. Отработка изученного материала на работу с DOM — Задание 1</h3>
+>
+<div data-demo="basis-practicum-1">
+<input id="inp" value="текст">
+<p id="res">начало: </p>
+</div>
+
+<h3>27. Отработка изученного материала на работу с DOM — Задание 2</h3>
+>
+<div data-demo="basis-practicum-2">
+<input type="text" value="10">
+<input type="text" value="20">
+<input type="text" value="30">
+<p id="res"></p>
+<input id="btn" type="submit" value="Посчитать">
+</div>
+
+<h3>27. Отработка изученного материала на работу с DOM — Задание 3</h3>
+>
+<div data-demo="basis-practicum-3">
+<input id="inp" value="12345">
+</div>
+
+<h3>27. Отработка изученного материала на работу с DOM — Задание 4</h3>
+>
+<div data-demo="basis-practicum-4">
+<input id="inp" value="1,2,3,4">
+</div>
+
+<h3>27. Отработка изученного материала на работу с DOM — Задание 5</h3>
+>
+<div data-demo="basis-practicum-5">
+<input id="inp" value="Иванов Иван Иванович" size="30">
+<br>
+<input id="f" placeholder="фамилия">
+<input id="i" placeholder="имя">
+<input id="o" placeholder="отчество">
+</div>
+
+<h3>27. Отработка изученного материала на работу с DOM — Задание 6</h3>
+>
+<div data-demo="basis-practicum-6">
+<input id="inp" value="иванов иван иванович" size="30">
+</div>
+
+<h3>27. Отработка изученного материала на работу с DOM — Задание 7</h3>
+>
+<div data-demo="basis-practicum-7">
+<input id="inp" value="это простой текст из слов" size="35">
+</div>
+
+<h3>27. Отработка изученного материала на работу с DOM — Задание 8</h3>
+>
+<div data-demo="basis-practicum-8">
+<input id="inp" value="31.12.2016">
+</div>
+
+<h3>27. Отработка изученного материала на работу с DOM — Задание 9</h3>
+>
+<div data-demo="basis-practicum-9">
+<input id="inp" value="мадам">
+<input id="btn" type="submit" value="Проверить">
+</div>
+
+<h3>27. Отработка изученного материала на работу с DOM — Задание 10</h3>
+>
+<div data-demo="basis-practicum-10">
+<input id="inp" value="12345">
+</div>
+
+<h3>27. Отработка изученного материала на работу с DOM — Задание 11</h3>
+>
+<div data-demo="basis-practicum-11">
+<div id="place">
+	<p>абзац</p>
+	<p>абзац</p>
+	<p>абзац</p>
+</div>
+<input id="btn" type="submit" value="Добавить номера">
+</div>
+
+<h3>27. Отработка изученного материала на работу с DOM — Задание 12</h3>
+>
+<div data-demo="basis-practicum-12">
+<a href="https://code.mu">первая</a><br>
+<a href="https://google.com">вторая</a>
+</div>
+
+<h3>27. Отработка изученного материала на работу с DOM — Задание 13</h3>
+>
+<div data-demo="basis-practicum-13">
+<a href="http://code.mu">обычная ссылка</a><br>
+<a href="https://google.com">защищённая ссылка</a>
+</div>
+
+<h3>27. Отработка изученного материала на работу с DOM — Задание 14</h3>
+>
+<div data-demo="basis-practicum-14">
+<div id="place">
+	<p>2</p>
+	<p>3</p>
+	<p>4</p>
+</div>
+</div>
+
+<h3>27. Отработка изученного материала на работу с DOM — Задание 15</h3>
+>
+<div data-demo="basis-practicum-15">
+<input id="inp" value="31.12.2016">
+</div>
+
+<h3>27. Отработка изученного материала на работу с DOM — Задание 16</h3>
+>
+<div data-demo="basis-practicum-16">
+<input id="inp" value="0" size="5">
+<input id="plus" type="submit" value="+1">
+<input id="minus" type="submit" value="-1">
+</div>
+
+<h3>27. Отработка изученного материала на работу с DOM — Задание 17</h3>
+>
+<div data-demo="basis-practicum-17">
+<input id="inp" value="0" size="5">
+<div id="place">
+	<p>абзац 1</p>
+	<p>абзац 2</p>
+</div>
+</div>
+
+<h3>27. Отработка изученного материала на работу с DOM — Задание 18</h3>
+>
+<div data-demo="basis-practicum-18">
+<div id="place">
+	<div>короткий</div>
+	<div>очень длинный текст, который нужно обрезать</div>
+</div>
+</div>
+
+<h3>27. Отработка изученного материала на работу с DOM — Задание 19</h3>
+>
+<div data-demo="basis-practicum-19">
+<input id="inp" size="15">
+<input id="btn" type="submit" value="Сгенерировать">
+</div>
+
+<h3>27. Отработка изученного материала на работу с DOM — Задание 20</h3>
+>
+<div data-demo="basis-practicum-20">
+<input id="inp" value="абвгдежз" size="15">
+<input id="btn" type="submit" value="Перемешать">
+</div>
+
+<h3>27. Отработка изученного материала на работу с DOM — Задание 21</h3>
+>
+<div data-demo="basis-practicum-21">
+<input id="inp" value="77" size="8"> градусов Фаренгейта
+<p id="res"></p>
+<input id="btn" type="submit" value="Перевести">
+</div>
+
+<h3>27. Отработка изученного материала на работу с DOM — Задание 22</h3>
+>
+<div data-demo="basis-practicum-22">
+<input id="inp" value="5" size="5">
+<p id="res"></p>
+<input id="btn" type="submit" value="Посчитать факториал">
+</div>
+
+<h3>27. Отработка изученного материала на работу с DOM — Задание 23</h3>
+>
+<div data-demo="basis-practicum-23">
+a: <input id="a" value="1" size="4">
+b: <input id="b" value="-3" size="4">
+c: <input id="c" value="2" size="4">
+<p id="res"></p>
+<input id="btn" type="submit" value="Найти корни">
+</div>
+
+<h3>28. Получение атрибутов в JavaScript — Задание 1</h3>
+>
+<div data-demo="attributes-getting-method-1">
+<input id="elem" value="text">
+</div>
+
+<h3>28. Получение атрибутов в JavaScript — Задание 2</h3>
+>
+<div data-demo="attributes-getting-method-2">
+<input id="elem" class="www zzz">
+</div>
+
+<h3>29. Установка атрибутов в JavaScript — Задание 1</h3>
+>
+<div data-demo="attributes-setting-method-1">
+<input id="elem">
+</div>
+
+<h3>29. Установка атрибутов в JavaScript — Задание 2</h3>
+>
+<div data-demo="attributes-setting-method-2">
+<input id="elem">
+</div>
+
+<h3>30. Удаление атрибутов в JavaScript — Задание 1</h3>
+>
+<div data-demo="attributes-removing-method-1">
+<input id="elem" value="text">
+</div>
+
+<h3>31. Проверка наличия атрибутов в JavaScript — Задание 1</h3>
+>
+<div data-demo="attributes-checking-method-1">
+<input id="elem" value="text">
+</div>
+
+<h3>32. Пользовательские атрибуты в JavaScript — Задание 1</h3>
+>
+<div data-demo="attributes-data-1">
+<div id="elem" data-text="str">text</div>
+</div>
+
+<h3>32. Пользовательские атрибуты в JavaScript — Задание 2</h3>
+>
+<div data-demo="attributes-data-2">
+<div data-num="1">text 1</div>
+<div data-num="2">text 2</div>
+<div data-num="3">text 3</div>
+<div data-num="4">text 4</div>
+<div data-num="5">text 5</div>
+</div>
+
+<h3>32. Пользовательские атрибуты в JavaScript — Задание 3</h3>
+>
+<div data-demo="attributes-data-3">
+<input id="counter" type="submit" value="Считать клики">
+<input id="show" type="submit" value="Показать количество">
+</div>
+
+<h3>32. Пользовательские атрибуты в JavaScript — Задание 4</h3>
+>
+<div data-demo="attributes-data-4">
+<input id="elem" data-length="5">
+</div>
+
+<h3>32. Пользовательские атрибуты в JavaScript — Задание 5</h3>
+>
+<div data-demo="attributes-data-5">
+<input id="elem" data-min="5" data-max="10">
+</div>
+
+<h3>33. Имена атрибутов с дефисами в JavaScript — Задание 1</h3>
+>
+<div data-demo="attributes-data-hyphenated-names-1">
+<div id="elem" data-product-price="1000" data-product-amount="5">товар яблоки</div>
+</div>
+
+<h3>34. Обращение к атрибутам через методы в JavaScript — Задание 1</h3>
+>
+<div data-demo="attributes-data-methods-1">
+<p>абзац</p>
+<p>абзац</p>
+<p>абзац</p>
+</div>
+
+<h3>35. Манипулирование массивом CSS классов в JavaScript — Задание 1</h3>
+>
+<div data-demo="attributes-classes-array-1">
+<p id="elem" class="www ggg zzz">текст</p>
+</div>
+
+<h3>35. Манипулирование массивом CSS классов в JavaScript — Задание 2</h3>
+>
+<div data-demo="attributes-classes-array-2">
+<p id="elem" class="www ggg zzz">текст</p>
+</div>
+
+<h3>36. Добавление CSS классов в JavaScript — Задание 1</h3>
+>
+<div data-demo="attributes-classes-adding-1">
+<p id="elem" class="www ggg zzz">текст</p>
+</div>
+
+<h3>37. Удаление CSS классов в JavaScript — Задание 1</h3>
+>
+<div data-demo="attributes-classes-removing-1">
+<p id="elem" class="www ggg zzz">текст</p>
+</div>
+
+<h3>38. Проверка CSS классов в JavaScript — Задание 1</h3>
+>
+<div data-demo="attributes-classes-checking-1">
+<p id="elem" class="www ggg zzz">текст</p>
+</div>
+
+<h3>39. Чередование CSS классов в JavaScript — Задание 1</h3>
+>
+<div data-demo="attributes-classes-toggling-1">
+<p id="elem">текст</p>
+</div>
+
+<h3>40. Стилизация элементов через атрибут style в JavaScript — Задание 1</h3>
+>
+<div data-demo="stylization-style-attribute-1">
+<div id="elem">див</div>
+<input id="btn" type="submit" value="Применить стили">
+</div>
+
+<h3>41. Стилизация свойств с дефисом в JavaScript — Задание 1</h3>
+>
+<div data-demo="stylization-hyphenated-properties-1">
+<div id="elem">текст дива</div>
+<input id="btn" type="submit" value="Применить стили">
+</div>
+
+<h3>42. Исключение при стилизации элементов в JavaScript — Задание 1</h3>
+>
+<div data-demo="stylization-exception-1">
+<ul id="list">
+	<li>один</li>
+	<li>два</li>
+	<li>три</li>
+</ul>
+<input id="btn" type="submit" value="Задать float">
+</div>
+
+<h3>43. Стилизация с помощью CSS классов на JavaScript — Задание 1</h3>
+>
+<div data-demo="stylization-classes-1">
+<p>Пояснение к заданию выведено ниже.</p>
+</div>
+
+<h3>43. Стилизация с помощью CSS классов на JavaScript — Задание 2</h3>
+>
+<div data-demo="stylization-classes-2">
+<p id="elem">текст абзаца</p>
+<input id="b1" type="submit" value="перечеркнуть">
+<input id="b2" type="submit" value="сделать жирным">
+<input id="b3" type="submit" value="сделать красным">
+</div>
+
+<h3>44. Преимущество стилизации с помощью CSS классов в JavaScript — Задание 1</h3>
+>
+<div data-demo="stylization-classes-advantages-1">
+<style>
+	.crossed { text-decoration: line-through; }
+	.bolded  { font-weight: bold; }
+	.colored { color: red; }
+</style>
+<p id="elem">текст абзаца</p>
+<input id="b1" type="submit" value="перечеркнуть">
+<input id="b2" type="submit" value="сделать жирным">
+<input id="b3" type="submit" value="сделать красным">
+</div>
+
+<h3>45. Нахождение потомков элементов в JavaScript — Задание 1</h3>
+>
+<div data-demo="searching-elements-descendants-1">
+<ul id="elem">
+	<li>text 1</li>
+	<li>text 2</li>
+	<li>text 3</li>
+</ul>
+</div>
+
+<h3>45. Нахождение потомков элементов в JavaScript — Задание 2</h3>
+>
+<div data-demo="searching-elements-descendants-2">
+<ul id="elem">
+	<li>text 1</li>
+	<li>text 2</li>
+	<li>text 3</li>
+</ul>
+</div>
+
+<h3>45. Нахождение потомков элементов в JavaScript — Задание 3</h3>
+>
+<div data-demo="searching-elements-descendants-3">
+<ul id="elem">
+	<li>text 1</li>
+	<li>text 2</li>
+	<li>text 3</li>
+</ul>
+</div>
+
+<h3>46. Нахождение родителей элементов в JavaScript — Задание 1</h3>
+>
+<div data-demo="searching-elements-parents-1">
+<div>
+	<ul>
+		<li>text 1</li>
+		<li id="elem">text 2</li>
+		<li>text 3</li>
+	</ul>
+</div>
+</div>
+
+<h3>47. Поиск всех родителей элементов в JavaScript — Задание 1</h3>
+>
+<div data-demo="searching-all-parents-1">
+<header>
+	<div>
+		<p><span id="elem">span</span></p>
+	</div>
+</header>
+</div>
+
+<h3>47. Поиск всех родителей элементов в JavaScript — Задание 2</h3>
+>
+<div data-demo="searching-all-parents-2">
+<header>
+	<div class="www">
+		<p class="www"><span id="elem">span</span></p>
+	</div>
+</header>
+</div>
+
+<h3>48. Поиск соседей элементов в JavaScript — Задание 1</h3>
+>
+<div data-demo="searching-siblings-1">
+<ul>
+	<li>text 1</li>
+	<li id="elem">text 2</li>
+	<li>text 3</li>
+</ul>
+</div>
+
+<h3>48. Поиск соседей элементов в JavaScript — Задание 2</h3>
+>
+<div data-demo="searching-siblings-2">
+<ul>
+	<li>text 1</li>
+	<li id="elem">text 2</li>
+	<li>text 3</li>
+</ul>
+</div>
+
+<h3>48. Поиск соседей элементов в JavaScript — Задание 3</h3>
+>
+<div data-demo="searching-siblings-3">
+<ul>
+	<li>text 1</li>
+	<li id="elem">text 2</li>
+	<li>text 3</li>
+	<li>text 4</li>
+</ul>
+</div>
+
+<h3>48. Поиск соседей элементов в JavaScript — Задание 4</h3>
+>
+<div data-demo="searching-siblings-4">
+<ul>
+	<li>text1</li>
+	<li>text2</li>
+	<li id="elem">text3</li>
+	<li>text4</li>
+	<li>text5</li>
+</ul>
+</div>
+
+<h3>49. Поиск элемента по id в JavaScript — Задание 1</h3>
+>
+<div data-demo="searching-by-id-1">
+<div id="elem-by-id"></div>
+</div>
+
+<h3>50. Поиск элемента по имени тега в JavaScript — Задание 1</h3>
+>
+<div data-demo="searching-by-tag-1">
+<ul>
+	<li>text 1</li>
+	<li>text 2</li>
+	<li>text 3</li>
+</ul>
+</div>
+
+<h3>51. Поиск элемента по имени класса в JavaScript — Задание 1</h3>
+>
+<div data-demo="searching-by-class-1">
+<p class="www">elem 1</p>
+<p class="www">elem 2</p>
+<p class="www">elem 3</p>
+</div>
+
+<h3>52. Поиск элементов внутри другого элемента в JavaScript — Задание 1</h3>
+>
+<div data-demo="searching-inside-element-1">
+<div id="parent">
+	<p class="www">text</p>
+	<p class="www">text</p>
+	<p class="ggg">text</p>
+</div>
+<p class="www">этот абзац снаружи, он не изменится</p>
+</div>
+
+<h3>53. Работа с узлами в JavaScript — Задание 1</h3>
+>
+<div data-demo="nodes-intro-1">
+<div id="elem">txt<b>tag</b><!--com-->txt<b>tag</b><!--com--></div>
+</div>
+
+<h3>53. Работа с узлами в JavaScript — Задание 2</h3>
+>
+<div data-demo="nodes-intro-2">
+<div id="elem">txt<b>tag</b><!--com-->txt<b>tag</b><!--com--></div>
+</div>
+
+<h3>53. Работа с узлами в JavaScript — Задание 3</h3>
+>
+<div data-demo="nodes-intro-3">
+<div id="elem">txt<b>tag</b><!--com-->txt<b>tag</b><!--com--></div>
+</div>
+
+<h3>54. Перебор узлов циклом в JavaScript — Задание 1</h3>
+>
+<div data-demo="nodes-loop-iteration-1">
+<div id="elem">txt<b>tag</b><!--com-->txt<b>tag</b><!--com--></div>
+</div>
+
+<h3>55. Название узлов в JavaScript — Задание 1</h3>
+>
+<div data-demo="nodes-name-1">
+<div id="elem">txt<b>tag</b><!--com-->txt<b>tag</b><!--com--></div>
+</div>
+
+<h3>56. Тип узлов в JavaScript — Задание 1</h3>
+>
+<div data-demo="nodes-type-1">
+<div id="elem">txt<b>tag</b><!--com-->txt<b>tag</b><!--com--></div>
+</div>
+
+<h3>57. Текст узлов в JavaScript — Задание 1</h3>
+>
+<div data-demo="nodes-text-1">
+<div id="elem">txt<b>tag</b><!--com-->txt<b>tag</b><!--com--></div>
+</div>
+
+<h3>57. Текст узлов в JavaScript — Задание 2</h3>
+>
+<div data-demo="nodes-text-2">
+<div id="elem">txt<b>tag</b><!--com-->txt<b>tag</b><!--com--></div>
+</div>
+
+<h3>57. Текст узлов в JavaScript — Задание 3</h3>
+>
+<div data-demo="nodes-text-3">
+<div id="elem">txt<b>tag</b><!--com-->txt<b>tag</b><!--com--></div>
+</div>
+
+<h3>57. Текст узлов в JavaScript — Задание 4</h3>
+>
+<div data-demo="nodes-text-4">
+<div id="elem">txt<b>tag</b><!--com-->txt<b>tag</b><!--com--></div>
+</div>
+
+<h3>58. Работа с текстареа в JavaScript — Задание 1</h3>
+>
+<div data-demo="form-textarea-1">
+<textarea>текст</textarea>
+<p id="res">здесь появится текст</p>
+</div>
+
+<h3>59. Атрибут disabled в JavaScript — Задание 1</h3>
+>
+<div data-demo="form-disabled-1">
+<input id="inp" value="текст">
+<input id="btn" type="submit" value="Заблокировать">
+</div>
+
+<h3>59. Атрибут disabled в JavaScript — Задание 2</h3>
+>
+<div data-demo="form-disabled-2">
+<input id="inp" value="текст">
+<input id="b1" type="submit" value="Заблокировать">
+<input id="b2" type="submit" value="Разблокировать">
+</div>
+
+<h3>59. Атрибут disabled в JavaScript — Задание 3</h3>
+>
+<div data-demo="form-disabled-3">
+<input id="inp" value="текст" disabled>
+<input id="btn" type="submit" value="Проверить">
+</div>
+
+<h3>60. Работа с чекбоксами в JavaScript — Задание 1</h3>
+>
+<div data-demo="form-checkbox-1">
+<input id="cb" type="checkbox"> чекбокс
+<br>
+<input id="b1" type="submit" value="Отметить">
+<input id="b2" type="submit" value="Снять отметку">
+</div>
+
+<h3>60. Работа с чекбоксами в JavaScript — Задание 2</h3>
+>
+<div data-demo="form-checkbox-2">
+<input id="cb" type="checkbox"> чекбокс
+<p id="res"></p>
+<input id="btn" type="submit" value="Проверить">
+</div>
+
+<h3>61. Чередование атрибутов без значений — Задание 1</h3>
+>
+<div data-demo="form-attributes-without-values-alternation-1">
+<p>Пояснение выведено ниже.</p>
+</div>
+
+<h3>61. Чередование атрибутов без значений — Задание 2</h3>
+>
+<div data-demo="form-attributes-without-values-alternation-2">
+<input id="cb" type="checkbox"> чекбокс
+<br>
+<input id="btn" type="submit" value="Переключить">
+</div>
+
+<h3>62. Работа с радиокнопками в JavaScript — Задание 1</h3>
+>
+<div data-demo="form-radio-1">
+<input type="radio" name="r" value="один"> один
+<input type="radio" name="r" value="два"> два
+<input type="radio" name="r" value="три"> три
+<p id="res"></p>
+<input id="btn" type="submit" value="Показать выбранное">
+</div>
+
+<h3>63. Событие change в JavaScript — Задание 1</h3>
+>
+<div data-demo="form-onchange-1">
+<input id="inp" value="текст">
+<p id="res"></p>
+</div>
+
+<h3>63. Событие change в JavaScript — Задание 2</h3>
+>
+<div data-demo="form-onchange-2">
+<input id="cb" type="checkbox"> чекбокс
+</div>
+
+<h3>63. Событие change в JavaScript — Задание 3</h3>
+>
+<div data-demo="form-onchange-3">
+<p>Пояснение выведено ниже.</p>
+</div>
+
+<h3>63. Событие change в JavaScript — Задание 4</h3>
+>
+<div data-demo="form-onchange-4">
+<input id="inp">
+</div>
+
+<h3>64. Событие input в JavaScript — Задание 1</h3>
+>
+<div data-demo="form-oninput-1">
+<input id="inp">
+</div>
+
+<h3>64. Событие input в JavaScript — Задание 2</h3>
+>
+<div data-demo="form-oninput-2">
+<input id="inp">
+<p id="res">Осталось символов: 5</p>
+</div>
+
+<h3>65. Методы focus и blur в JavaScript — Задание 1</h3>
+>
+<div data-demo="form-focus-blur-1">
+<input id="inp1">
+<input id="inp2">
+</div>
+
+<h3>66. Поиск ошибок в коде с формами в JavaScript — Задание 1</h3>
+>
+<div data-demo="form-mistakes-1">
+<textarea>текст</textarea>
+<div></div>
+</div>
+
+<h3>66. Поиск ошибок в коде с формами в JavaScript — Задание 2</h3>
+>
+<div data-demo="form-mistakes-2">
+<input type="checkbox"> чекбокс
+<div></div>
+<button>button</button>
+</div>
+
+<h3>66. Поиск ошибок в коде с формами в JavaScript — Задание 3</h3>
+>
+<div data-demo="form-mistakes-3">
+<input type="checkbox"> чекбокс
+<button>button</button>
+</div>
+
+<h3>67. Работа с выпадающими списками в JavaScript — Задание 1</h3>
+>
+<div data-demo="form-select-intro-1">
+<select id="sel">
+	<option>первый</option>
+	<option>второй</option>
+	<option>третий</option>
+</select>
+<p id="res"></p>
+<input id="btn" type="submit" value="Показать выбранное">
+</div>
+
+<h3>67. Работа с выпадающими списками в JavaScript — Задание 2</h3>
+>
+<div data-demo="form-select-intro-2">
+<select id="sel"></select>
+</div>
+
+<h3>68. Атрибут value в выпадающих списках в JavaScript — Задание 1</h3>
+>
+<div data-demo="form-select-value-attribute-1">
+<select id="sel"></select>
+</div>
+
+<h3>69. Изменение выбранного пункта списка на JavaScript — Задание 1</h3>
+>
+<div data-demo="form-select-selected-item-changing-1">
+<select id="sel"></select>
+</div>
+
+<h3>70. Номер выбранного пункта выпадающего списка в JavaScript — Задание 1</h3>
+>
+<div data-demo="form-select-selected-item-number-1">
+<input id="inp" value="1">
+<select id="sel">
+	<option>первый</option>
+	<option>второй</option>
+	<option>третий</option>
+</select>
+</div>
+
+<h3>70. Номер выбранного пункта выпадающего списка в JavaScript — Задание 2</h3>
+>
+<div data-demo="form-select-selected-item-number-2">
+<select id="sel"></select>
+</div>
+
+<h3>71. Массив пунктов выпадающего списка на JavaScript — Задание 1</h3>
+>
+<div data-demo="form-select-items-as-array-1">
+<select id="sel" size="3">
+	<option value="1">первый</option>
+	<option value="2">второй</option>
+	<option value="3">третий</option>
+</select>
+</div>
+
+<h3>72. Работа с пунктами выпадающего списка на JavaScript — Задание 1</h3>
+>
+<div data-demo="form-select-options-1">
+<select id="sel" size="3">
+	<option>первый</option>
+	<option selected>второй</option>
+	<option>третий</option>
+</select>
+</div>
+
+<h3>73. Выбор пункта списка в JavaScript — Задание 1</h3>
+>
+<div data-demo="form-select-options-selecting-1">
+<select id="sel" size="3">
+	<option>первый</option>
+	<option>второй</option>
+	<option>третий</option>
+</select>
+<br>
+<input id="btn" type="submit" value="Выбрать последний">
+</div>
+
+<h3>74. Получение выбранного оптиона в JavaScript — Задание 1</h3>
+>
+<div data-demo="form-select-selected-options-getting-1">
+<select id="sel" size="3">
+	<option>первый</option>
+	<option selected>второй</option>
+	<option>третий</option>
+</select>
+<br>
+<input id="btn" type="submit" value="Показать выбранный">
+</div>
+
+<h3>74. Получение выбранного оптиона в JavaScript — Задание 2</h3>
+>
+<div data-demo="form-select-selected-options-getting-2">
+<select id="sel" size="3">
+	<option>первый</option>
+	<option selected>второй</option>
+	<option>третий</option>
+</select>
+<br>
+<input id="btn" type="submit" value="Добавить знак">
+</div>
+
+<h3>75. Основы работы с объектом Event в JavaScript — Задание 1</h3>
+>
+<div data-demo="object-Event-intro-1">
+<button id="elem">кнопка</button>
+</div>
+
+<h3>76. Координаты события в JavaScript — Задание 1</h3>
+>
+<div data-demo="object-Event-event-coordinates-1">
+<div id="elem" style="border: 1px solid #999; padding: 20px;">
+	здесь появятся координаты
+</div>
+</div>
+
+<h3>77. Тип события в объекте Event в JavaScript — Задание 1</h3>
+>
+<div data-demo="object-Event-event-type-1">
+<button id="elem">кнопка</button>
+</div>
+
+<h3>78. Элемент события в объекте Event в JavaScript — Задание 1</h3>
+>
+<div data-demo="object-Event-event-element-1">
+<ul id="elem">
+	<li>text 1</li>
+	<li>text 2</li>
+	<li>text 3</li>
+</ul>
+</div>
+
+<h3>79. Получение нажатых клавиш в JavaScript — Задание 1</h3>
+>
+<div data-demo="object-Event-pressed-keys-getting-1">
+<input id="inp">
+</div>
+
+<h3>79. Получение нажатых клавиш в JavaScript — Задание 2</h3>
+>
+<div data-demo="object-Event-pressed-keys-getting-2">
+<input id="inp">
+</div>
+
+<h3>79. Получение нажатых клавиш в JavaScript — Задание 3</h3>
+>
+<div data-demo="object-Event-pressed-keys-getting-3">
+<input id="inp">
+</div>
+
+<h3>79. Получение нажатых клавиш в JavaScript — Задание 4</h3>
+>
+<div data-demo="object-Event-pressed-keys-getting-4">
+<input id="inp" value="текст">
+</div>
+
+<h3>79. Получение нажатых клавиш в JavaScript — Задание 5</h3>
+>
+<div data-demo="object-Event-pressed-keys-getting-5">
+<input id="inp">
+<p id="res"></p>
+</div>
+
+<h3>80. Отслеживание клавиш-модификаторов в JavaScript — Задание 1</h3>
+>
+<div data-demo="object-Event-keys-modifiers-1">
+<div id="elem" style="border: 1px solid #999; padding: 10px;">текст</div>
+</div>
+
+<h3>80. Отслеживание клавиш-модификаторов в JavaScript — Задание 2</h3>
+>
+<div data-demo="object-Event-keys-modifiers-2">
+<ul id="elem">
+	<li>text 1</li>
+	<li>text 2</li>
+	<li>text 3</li>
+</ul>
+</div>
+
+<h3>81. Отмена действия по умолчанию в JavaScript — Задание 1</h3>
+>
+<div data-demo="object-Event-cancel-default-action-1">
+<a href="https://code.mu">первая ссылка</a><br>
+<a href="https://google.com">вторая ссылка</a>
+</div>
+
+<h3>81. Отмена действия по умолчанию в JavaScript — Задание 2</h3>
+>
+<div data-demo="object-Event-cancel-default-action-2">
+<input id="inp1" value="2">
+<input id="inp2" value="3">
+<p id="res"></p>
+<a id="link" href="https://code.mu">посчитать сумму</a>
+</div>
+
+<h3>82. Всплытие событий в JavaScript — Задание 1</h3>
+>
+<div data-demo="object-Event-events-bubbling-1">
+<div id="outer" style="border:1px solid red; padding:20px;">внешний
+	<div id="middle" style="border:1px solid orange; padding:20px;">средний
+		<div id="inner" style="border:1px solid green; padding:20px;">внутренний</div>
+	</div>
+</div>
+</div>
+
+<h3>82. Всплытие событий в JavaScript — Задание 2</h3>
+>
+<div data-demo="object-Event-events-bubbling-2">
+<div id="wrap" style="border:1px solid #999; padding:15px;">
+	<input>
+</div>
+</div>
+
+<h3>83. Получение целевого элемента при всплытии событий — Задание 1</h3>
+>
+<div data-demo="object-Event-bubbling-target-element-1">
+<div id="outer" style="border:1px solid red; padding:20px;">
+	<ul style="border:1px solid orange; padding:20px;">
+		<li style="border:1px solid green; padding:10px;">1</li>
+		<li style="border:1px solid green; padding:10px;">2</li>
+	</ul>
+</div>
+</div>
+
+<h3>83. Получение целевого элемента при всплытии событий — Задание 2</h3>
+>
+<div data-demo="object-Event-bubbling-target-element-2">
+<div id="outer" style="border:1px solid red; padding:20px;">
+	<ul style="border:1px solid orange; padding:20px;">
+		<li style="border:1px solid green; padding:10px;">1</li>
+		<li style="border:1px solid green; padding:10px;">2</li>
+	</ul>
+</div>
+</div>
+
+<h3>84. Применение прекращения всплытия событий в JavaScript — Задание 1</h3>
+>
+<div data-demo="object-Event-bubbling-usage-1">
+<div id="outer" style="border:1px solid red; padding:25px;">внешний
+	<div id="inner" style="border:1px solid green; padding:20px;">внутренний</div>
+</div>
+</div>
+
+<h3>85. Делегирование событий в JavaScript — Задание 1</h3>
+>
+<div data-demo="object-Event-events-delegation-1">
+<ul id="elem">
+	<li>text 1</li>
+	<li>text 2</li>
+</ul>
+<input id="btn" type="submit" value="Добавить пункт">
+</div>
+
+<h3>86. Универсальное делегирование событий в JavaScript — Задание 1</h3>
+>
+<div data-demo="object-Event-universal-events-delegation-1">
+<ul id="elem">
+	<li>text <b>жирный</b></li>
+	<li>text 2</li>
+</ul>
+</div>
+
+<h3>87. Создание и вставка элементов на JavaScript — Задание 1</h3>
+>
+<div data-demo="manipulation-creating-and-inserting-elements-1">
+<ol id="elem"></ol>
+</div>
+
+<h3>87. Создание и вставка элементов на JavaScript — Задание 2</h3>
+>
+<div data-demo="manipulation-creating-and-inserting-elements-2">
+<ol id="elem"></ol>
+<button id="button">click me</button>
+</div>
+
+<h3>88. Привязывание событий при вставке элементов на JavaScript — Задание 1</h3>
+>
+<div data-demo="manipulation-insertion-binding-events-1">
+<ol id="elem"></ol>
+<button id="button">Добавить пункт</button>
+</div>
+
+<h3>89. Создание элементов в цикле на JavaScript — Задание 1</h3>
+>
+<div data-demo="manipulation-loop-elements-creating-1">
+<ul id="elem"></ul>
+</div>
+
+<h3>90. Навешивание обработчиков в цикле на JavaScript — Задание 1</h3>
+>
+<div data-demo="manipulation-loop-binding-handlers-1">
+<div id="elem"></div>
+<p id="res"></p>
+</div>
+
+<h3>91. Удаление элементов на JavaScript — Задание 1</h3>
+>
+<div data-demo="manipulation-elements-removing-1">
+<ul>
+	<li>1</li>
+	<li>2</li>
+	<li>3</li>
+</ul>
+</div>
+
+<h3>91. Удаление элементов на JavaScript — Задание 2</h3>
+>
+<div data-demo="manipulation-elements-removing-2">
+<ul id="parent">
+	<li>1</li>
+	<li>2</li>
+	<li>3</li>
+</ul>
+<input type="submit" id="button" value="Удалить последний">
+</div>
+
+<h3>92. Вставка элементов в начало или в конец на JavaScript — Задание 1</h3>
+>
+<div data-demo="manipulation-insertion-edge-1">
+<ul id="elem">
+	<li>text 1</li>
+	<li>text 2</li>
+	<li>text 3</li>
+</ul>
+</div>
+
+<h3>93. Вставка элементов перед элементами на JavaScript — Задание 1</h3>
+>
+<div data-demo="manipulation-insertion-before-1">
+<ul id="parent">
+	<li>text 1</li>
+	<li>text 2</li>
+	<li id="elem">text 3</li>
+</ul>
+</div>
+
+<h3>93. Вставка элементов перед элементами на JavaScript — Задание 2</h3>
+>
+<div data-demo="manipulation-insertion-before-2">
+<ul id="parent">
+	<li>text 1</li>
+	<li id="elem">text 2</li>
+</ul>
+</div>
+
+<h3>94. Смежная вставка элементов на JavaScript — Задание 1</h3>
+>
+<div data-demo="manipulation-insertion-adjacently-1">
+<div id="elem" style="border: 1px solid red;">
+	<p>text</p>
+	<p>text</p>
+</div>
+</div>
+
+<h3>94. Смежная вставка элементов на JavaScript — Задание 2</h3>
+>
+<div data-demo="manipulation-insertion-adjacently-2">
+<div id="elem" style="border: 1px solid red;">
+	<p>text</p>
+	<p>text</p>
+</div>
+</div>
+
+<h3>94. Смежная вставка элементов на JavaScript — Задание 3</h3>
+>
+<div data-demo="manipulation-insertion-adjacently-3">
+<div id="elem" style="border: 1px solid red;">
+	<p>text</p>
+	<p>text</p>
+</div>
+</div>
+
+<h3>94. Смежная вставка элементов на JavaScript — Задание 4</h3>
+>
+<div data-demo="manipulation-insertion-adjacently-4">
+<div id="elem" style="border: 1px solid red;">
+	<p>text</p>
+	<p>text</p>
+</div>
+</div>
+
+<h3>95. Смежная вставка тегов на JavaScript — Задание 1</h3>
+>
+<div data-demo="manipulation-insertion-adjacent-tag-1">
+<div id="elem" style="border: 1px solid red;">
+	<p>text</p>
+	<p>text</p>
+</div>
+</div>
+
+<h3>96. Клонирование элементов на JavaScript — Задание 1</h3>
+>
+<div data-demo="manipulation-elements-cloning-1">
+<input id="inp" value="текст">
+<input id="btn" type="submit" value="Клонировать">
+<div id="place"></div>
+</div>
+
+<h3>97. Проверка элементов в JavaScript — Задание 1</h3>
+>
+<div data-demo="manipulation-elements-checking-1">
+<div id="elem" class="www">див</div>
+</div>
+
+<h3>97. Проверка элементов в JavaScript — Задание 2</h3>
+>
+<div data-demo="manipulation-elements-checking-2">
+<div id="elem">див</div>
+</div>
+
+<h3>97. Проверка элементов в JavaScript — Задание 3</h3>
+>
+<div data-demo="manipulation-elements-checking-3">
+<div id="elem1">
+	<p id="elem2">абзац внутри</p>
+</div>
+</div>
+
+<h3>98. Создание элементов из массива на JavaScript — Задание 1</h3>
+>
+<div data-demo="practice-elements-creating-via-array-1">
+<div id="place"></div>
+</div>
+
+<h3>99. Практика на создание списков ul на JavaScript — Задание 1</h3>
+>
+<div data-demo="practice-lists-creating-1">
+<ul id="elem"></ul>
+</div>
+
+<h3>99. Практика на создание списков ul на JavaScript — Задание 2</h3>
+>
+<div data-demo="practice-lists-creating-2">
+<ul id="elem"></ul>
+</div>
+
+<h3>99. Практика на создание списков ul на JavaScript — Задание 3</h3>
+>
+<div data-demo="practice-lists-creating-3">
+<ul id="elem"></ul>
+</div>
+
+<h3>99. Практика на создание списков ul на JavaScript — Задание 4</h3>
+>
+<div data-demo="practice-lists-creating-4">
+<ul id="elem"></ul>
+</div>
+
+<h3>100. Создание HTML таблиц на JavaScript — Задание 1</h3>
+>
+<div data-demo="practice-tables-creating-1">
+<table id="table" border="1"></table>
+</div>
+
+<h3>100. Создание HTML таблиц на JavaScript — Задание 2</h3>
+>
+<div data-demo="practice-tables-creating-2">
+<table id="table" border="1"></table>
+</div>
+
+<h3>100. Создание HTML таблиц на JavaScript — Задание 3</h3>
+>
+<div data-demo="practice-tables-creating-3">
+<table id="table" border="1"></table>
+</div>
+
+<h3>100. Создание HTML таблиц на JavaScript — Задание 4</h3>
+>
+<div data-demo="practice-tables-creating-4">
+Рядов: <input id="rows" value="5" size="3">
+Колонок: <input id="cols" value="3" size="3">
+<input id="btn" type="submit" value="Построить">
+<table id="table" border="1"></table>
+</div>
+
+<h3>101. Последовательное заполнение HTML таблиц на JavaScript — Задание 1</h3>
+>
+<div data-demo="practice-tables-consistent-filling-1">
+<table id="table" border="1"></table>
+</div>
+
+<h3>101. Последовательное заполнение HTML таблиц на JavaScript — Задание 2</h3>
+>
+<div data-demo="practice-tables-consistent-filling-2">
+<table id="table" border="1"></table>
+</div>
+
+<h3>102. Создание HTML таблицы из массива на JavaScript — Задание 1</h3>
+>
+<div data-demo="practice-table-creating-via-array-1">
+<table id="table" border="1"></table>
+</div>
+
+<h3>102. Создание HTML таблицы из массива на JavaScript — Задание 2</h3>
+>
+<div data-demo="practice-table-creating-via-array-2">
+<table id="table" border="1"></table>
+</div>
+
+<h3>103. Создание HTML таблицы из массива объектов на JavaScript — Задание 1</h3>
+>
+<div data-demo="practice-table-creating-via-objects-array-1">
+<table id="table" border="1"></table>
+</div>
+
+<h3>103. Создание HTML таблицы из массива объектов на JavaScript — Задание 2</h3>
+>
+<div data-demo="practice-table-creating-via-objects-array-2">
+<table id="table" border="1"></table>
+</div>
+
+<h3>103. Создание HTML таблицы из массива объектов на JavaScript — Задание 3</h3>
+>
+<div data-demo="practice-table-creating-via-objects-array-3">
+<table id="table" border="1"></table>
+</div>
+
+<h3>104. Добавление рядов и колонок в HTML таблицу на JavaScript — Задание 1</h3>
+>
+<div data-demo="practice-table-rows-cols-adding-1">
+<table id="table" border="1">
+	<tr><td>1</td><td>2</td></tr>
+	<tr><td>3</td><td>4</td></tr>
+</table>
+<input id="btn" type="submit" value="Добавить ряд">
+</div>
+
+<h3>104. Добавление рядов и колонок в HTML таблицу на JavaScript — Задание 2</h3>
+>
+<div data-demo="practice-table-rows-cols-adding-2">
+<table id="table" border="1">
+	<tr><td>1</td><td>2</td></tr>
+	<tr><td>3</td><td>4</td></tr>
+</table>
+<input id="btn" type="submit" value="Добавить колонку">
+</div>
+
+<h3>105. Изменение ячеек HTML таблицы на JavaScript — Задание 1</h3>
+>
+<div data-demo="practice-tables-cells-modification-1">
+<table id="table" border="1">
+	<tr><td>1</td><td>2</td></tr>
+	<tr><td>3</td><td>4</td></tr>
+</table>
+<input id="btn" type="submit" value="Удвоить числа">
+</div>
+
+<h3>106. Самоудаление новых элементов на JavaScript — Задание 1</h3>
+>
+<div data-demo="practice-new-elements-removing-1">
+<ul id="parent">
+	<li>1</li>
+	<li>2</li>
+</ul>
+<input type="submit" id="button" value="Добавить">
+</div>
+
+<h3>107. Ссылка на удаление элемента на JavaScript — Задание 1</h3>
+>
+<div data-demo="practice-removing-link-1">
+<ul id="elem">
+	<li>text 1 <a href="#">удалить</a></li>
+	<li>text 2 <a href="#">удалить</a></li>
+	<li>text 3 <a href="#">удалить</a></li>
+</ul>
+</div>
+
+<h3>108. Создание ссылок для удаление элементов на JavaScript — Задание 1</h3>
+>
+<div data-demo="practice-creating-removing-links-1">
+<ul id="elem">
+	<li>text 1</li>
+	<li>text 2</li>
+	<li>text 3</li>
+</ul>
+</div>
+
+<h3>108. Создание ссылок для удаление элементов на JavaScript — Задание 2</h3>
+>
+<div data-demo="practice-creating-removing-links-2">
+<table id="table" border="1">
+	<tr><td>1</td><td>2</td></tr>
+	<tr><td>3</td><td>4</td></tr>
+</table>
+</div>
+
+<h3>109. Редактирование отдельного элемента на JavaScript — Задание 1</h3>
+>
+<div data-demo="practice-single-element-editing-1">
+<input id="inp" value="текст">
+<p id="elem">текст</p>
+</div>
+
+<h3>109. Редактирование отдельного элемента на JavaScript — Задание 2</h3>
+>
+<div data-demo="practice-single-element-editing-2">
+<p id="elem">текст для редактирования</p>
+</div>
+
+<h3>110. Прячем текст при редактировании элемента на JavaScript — Задание 1</h3>
+>
+<div data-demo="practice-edit-hiding-text-1">
+<p id="elem">текст для редактирования</p>
+<input id="inp" style="display: none;">
+</div>
+
+<h3>111. Редактирование в группе элементов на JavaScript — Задание 1</h3>
+>
+<div data-demo="practice-elements-group-editing-1">
+<ul id="elem">
+	<li>text 1</li>
+	<li>text 2</li>
+	<li>text 3</li>
+</ul>
+</div>
+
+<h3>111. Редактирование в группе элементов на JavaScript — Задание 2</h3>
+>
+<div data-demo="practice-elements-group-editing-2">
+<table id="table" border="1">
+	<tr><td>1</td><td>2</td></tr>
+	<tr><td>3</td><td>4</td></tr>
+</table>
+</div>
+
+<h3>112. Одновременное редактирование и удаление элементов на JavaScript — Задание 1</h3>
+>
+<div data-demo="practice-removing-and-editing-together-1">
+<div id="parent">
+	<p><span>text1</span></p>
+	<p><span>text2</span></p>
+</div>
+</div>
+
+<h3>112. Одновременное редактирование и удаление элементов на JavaScript — Задание 2</h3>
+>
+<div data-demo="practice-removing-and-editing-together-2">
+<div id="parent">
+	<p>text1</p>
+	<p>text2</p>
+</div>
+</div>
+
+<h3>113. Стилизация элементов на JavaScript — Задание 1</h3>
+>
+<div data-demo="practice-elements-stylization-1">
+<div id="place">
+	<p>text1</p>
+	<p>text2</p>
+</div>
+</div>
+
+<h3>113. Стилизация элементов на JavaScript — Задание 2</h3>
+>
+<div data-demo="practice-elements-stylization-2">
+<div id="place">
+	<p>text1</p>
+	<p>text2</p>
+</div>
+</div>
+
+<h3>113. Стилизация элементов на JavaScript — Задание 3</h3>
+>
+<div data-demo="practice-elements-stylization-3">
+<table id="table" border="1">
+	<tr><td>1</td><td>2</td></tr>
+	<tr><td>3</td><td>4</td></tr>
+</table>
+</div>
+
+<h3>113. Стилизация элементов на JavaScript — Задание 4</h3>
+>
+<div data-demo="practice-elements-stylization-4">
+<table id="table" border="1">
+	<tr><td>1</td><td>2</td></tr>
+	<tr><td>3</td><td>4</td></tr>
+</table>
+</div>
+
+<h3>114. Кнопки для скрытия и показа элемента на JavaScript — Задание 1</h3>
+>
+<div data-demo="practice-hide-show-button-1">
+<input id="btn" type="submit" value="Скрыть">
+<div id="elem" style="border:1px solid #999; padding:10px;">содержимое</div>
+</div>
+
+<h3>115. Много элементов с кнопками показа на JavaScript — Задание 1</h3>
+>
+<div data-demo="practice-many-elements-with-showing-buttons-1">
+<input type="submit" value="Показать 1" data-target="p1">
+<p id="p1" style="display:none;">текст 1</p>
+<input type="submit" value="Показать 2" data-target="p2">
+<p id="p2" style="display:none;">текст 2</p>
+</div>
+
+<h3>115. Много элементов с кнопками показа на JavaScript — Задание 2</h3>
+>
+<div data-demo="practice-many-elements-with-showing-buttons-2">
+<div class="block">
+	<input type="submit" value="Показать 1">
+	<p style="display:none;">текст 1</p>
+</div>
+<div class="block">
+	<input type="submit" value="Показать 2">
+	<p style="display:none;">текст 2</p>
+</div>
+</div>
+
+<h3>115. Много элементов с кнопками показа на JavaScript — Задание 3</h3>
+>
+<div data-demo="practice-many-elements-with-showing-buttons-3">
+<input type="submit" value="Показать 1">
+<p style="display:none;">текст 1</p>
+<input type="submit" value="Показать 2">
+<p style="display:none;">текст 2</p>
+</div>
+
+<h3>116. Активация элементов на JavaScript — Задание 1</h3>
+>
+<div data-demo="practice-elements-activations-1">
+<ul id="elem">
+	<li>text 1</li>
+	<li>text 2</li>
+	<li>text 3</li>
+</ul>
+</div>
+
+<h3>116. Активация элементов на JavaScript — Задание 2</h3>
+>
+<div data-demo="practice-elements-activations-2">
+<ul id="elem">
+	<li>text 1</li>
+	<li>text 2</li>
+	<li>text 3</li>
+</ul>
+</div>
+
+<h3>117. Чередование стилей активации на JavaScript — Задание 1</h3>
+>
+<div data-demo="practice-activation-styles-alternation-1">
+<ul id="elem">
+	<li>text 1</li>
+	<li>text 2</li>
+</ul>
+</div>
+
+<h3>117. Чередование стилей активации на JavaScript — Задание 2</h3>
+>
+<div data-demo="practice-activation-styles-alternation-2">
+<ul id="elem">
+	<li>text 1</li>
+	<li>text 2</li>
+</ul>
+</div>
+
+<h3>118. Практика на изменение элементов на JavaScript — Задание 1</h3>
+>
+<div data-demo="practice-elements-changing-training-1">
+<ul id="elem"></ul>
+</div>
+
+<h3>118. Практика на изменение элементов на JavaScript — Задание 2</h3>
+>
+<div data-demo="practice-elements-changing-training-2">
+<ul id="elem"></ul>
+</div>
+
+<h3>118. Практика на изменение элементов на JavaScript — Задание 3</h3>
+>
+<div data-demo="practice-elements-changing-training-3">
+<ul id="elem"></ul>
+<input id="newItem" placeholder="новый пункт">
+<input id="add" type="submit" value="Добавить">
+</div>
+
+<h3>118. Практика на изменение элементов на JavaScript — Задание 4</h3>
+>
+<div data-demo="practice-elements-changing-training-4">
+<ul id="elem"></ul>
+</div>
+
+<h3>118. Практика на изменение элементов на JavaScript — Задание 5</h3>
+>
+<div data-demo="practice-elements-changing-training-5">
+<ul id="elem"></ul>
+</div>
+
+<h3>118. Практика на изменение элементов на JavaScript — Задание 6</h3>
+>
+<div data-demo="practice-elements-changing-training-6">
+<table id="table" border="1"></table>
+</div>
+
+<h3>118. Практика на изменение элементов на JavaScript — Задание 7</h3>
+>
+<div data-demo="practice-elements-changing-training-7">
+<table id="table" border="1"></table>
+</div>
+
+<h3>118. Практика на изменение элементов на JavaScript — Задание 8</h3>
+>
+<div data-demo="practice-elements-changing-training-8">
+<table id="table" border="1"></table>
+</div>
+
+<h3>118. Практика на изменение элементов на JavaScript — Задание 9</h3>
+>
+<div data-demo="practice-elements-changing-training-9">
+<table id="table" border="1"></table>
+<input id="n" placeholder="имя" size="10">
+<input id="a" placeholder="возраст" size="6">
+<input id="s" placeholder="зарплата" size="8">
+<input id="btn" type="submit" value="Добавить">
+</div>
+
+<h3>118. Практика на изменение элементов на JavaScript — Задание 10</h3>
+>
+<div data-demo="practice-elements-changing-training-10">
+<ul id="elem"></ul>
+</div>
+
+<h3>118. Практика на изменение элементов на JavaScript — Задание 11</h3>
+>
+<div data-demo="practice-elements-changing-training-11">
+<ul id="elem"></ul>
+</div>
+
+<h3>118. Практика на изменение элементов на JavaScript — Задание 12</h3>
+>
+<div data-demo="practice-elements-changing-training-12">
+<ul id="elem"></ul>
+</div>
+
+<h3>118. Практика на изменение элементов на JavaScript — Задание 13</h3>
+>
+<div data-demo="practice-elements-changing-training-13">
+<ul id="elem"></ul>
+<input id="n" placeholder="имя" size="10">
+<input id="a" placeholder="возраст" size="6">
+<input id="s" placeholder="зарплата" size="8">
+<input id="btn" type="submit" value="Добавить">
+</div>
+
+<h3>119. Функции для работы с DOM элементом на JavaScript — Задание 1</h3>
+>
+<div data-demo="functions-dom-element-functions-1">
+<p id="elem">текст по id</p>
+<p class="www">текст по классу</p>
+</div>
+
+<h3>119. Функции для работы с DOM элементом на JavaScript — Задание 2</h3>
+>
+<div data-demo="functions-dom-element-functions-2">
+<p id="elem">наведите курсор</p>
+</div>
+
+<h3>120. Функции для работы с группой DOM элементов на JavaScript — Задание 1</h3>
+>
+<div data-demo="functions-elements-group-functions-1">
+<p>text 1</p>
+<p>text 2</p>
+<p>text 3</p>
+</div>
+
+<h3>121. Передача коллбэка для работы с DOM на JavaScript — Задание 1</h3>
+>
+<div data-demo="functions-callback-passing-1">
+<p>text 1</p>
+<p>text 2</p>
+</div>
+
+<h3>122. Передача порядкового номера в коллбэк на JavaScript — Задание 1</h3>
+>
+<div data-demo="functions-callback-sequence-number-passing-1">
+<p>text 1</p>
+<p>text 2</p>
+<p>text 3</p>
+</div>
+
+<h3>123. Передача DOM элемента параметром функции на JavaScript — Задание 1</h3>
+>
+<div data-demo="functions-passing-element-as-parameter-1">
+<p>text 1</p>
+<p>text 2</p>
+</div>
+
+<h3>123. Передача DOM элемента параметром функции на JavaScript — Задание 2</h3>
+>
+<div data-demo="functions-passing-element-as-parameter-2">
+<p>text 1</p>
+<p>text 2</p>
+</div>
+
+<h3>123. Передача DOM элемента параметром функции на JavaScript — Задание 3</h3>
+>
+<div data-demo="functions-passing-element-as-parameter-3">
+<input id="inp">
+</div>
+
+<h3>124. Передача группы DOM элементов параметрами функций на JavaScript — Задание 1</h3>
+>
+<div data-demo="functions-passing-group-as-parameter-1">
+<p>text 1</p>
+<p>text 2</p>
+</div>
+
+<h3>124. Передача группы DOM элементов параметрами функций на JavaScript — Задание 2</h3>
+>
+<div data-demo="functions-passing-group-as-parameter-2">
+<ul id="elem"></ul>
+</div>
+
+<h3>124. Передача группы DOM элементов параметрами функций на JavaScript — Задание 3</h3>
+>
+<div data-demo="functions-passing-group-as-parameter-3">
+<ul id="elem"></ul>
+</div>
+
+<h3>125. Функция для создания HTML таблиц на JavaScript — Задание 1</h3>
+>
+<div data-demo="functions-tables-creating-function-1">
+<div id="place"></div>
+</div>
+
+<h3>126. Возврат таблицы из функции на JavaScript — Задание 1</h3>
+>
+<div data-demo="functions-returning-table-1">
+<div id="place"></div>
+</div>
+
+<h3>126. Возврат таблицы из функции на JavaScript — Задание 2</h3>
+>
+<div data-demo="functions-returning-table-2">
+<div id="elem" style="border:1px solid #999; padding:10px;">
+	<p>1</p>
+	<p>2</p>
+</div>
+</div>
+
+<h3>127. Функция для создания таблицы из массива на JavaScript — Задание 1</h3>
+>
+<div data-demo="functions-tables-creating-function-array-1">
+<div id="place"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
