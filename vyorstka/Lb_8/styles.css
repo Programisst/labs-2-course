@@ -1,0 +1,453 @@
+/* Общие стили */
+.parent {
+	display: flex; /* делает детей флекс-элементами */
+	width: 900px;
+	height: 400px;
+	margin: 20px auto; /* по центру страницы */
+	border: 1px solid red; /* родитель */
+}
+.child {
+	border: 1px solid green; /* дети */
+}
+
+
+/* 2. flex-direction */
+
+/* 2.1. В ряд */
+.direction .parent {
+	flex-direction: row; /* слева направо */
+}
+.direction .child {
+	width: 120px;
+	height: 60px;
+}
+
+/* 2.2. В колонку */
+.column-direction .parent {
+	flex-direction: column; /* сверху вниз */
+}
+.column-direction .child {
+	width: 120px;
+	height: 60px;
+}
+
+/* 2.3. Перевёрнутый ряд */
+.row-reverse .parent {
+	flex-direction: row-reverse; /* справа налево */
+}
+.row-reverse .child {
+	width: 120px;
+	height: 60px;
+}
+
+/* 2.4. Перевёрнутая колонка */
+.column-reverse .parent {
+	flex-direction: column-reverse; /* снизу вверх */
+}
+.column-reverse .child {
+	width: 120px;
+	height: 60px;
+}
+
+
+/* 3. justify-content */
+
+/* 3.1. Образец 1 */
+.main-axis-1 .parent {
+	flex-direction: row;
+	justify-content: flex-end;
+}
+.main-axis-1 .child {
+	width: 120px;
+	height: 60px;
+}
+
+/* 3.2. Образец 2 */
+.main-axis-2 .parent {
+	flex-direction: column;
+	justify-content: flex-end;
+}
+.main-axis-2 .child {
+	width: 120px;
+	height: 60px;
+}
+
+/* 3.3. Образец 3 */
+.main-axis-3 .parent {
+	flex-direction: row-reverse;
+	justify-content: flex-start;
+}
+.main-axis-3 .child {
+	width: 120px;
+	height: 60px;
+}
+
+/* 3.4. Образец 4 */
+.main-axis-4 .parent {
+	flex-direction: row-reverse;
+	justify-content: flex-end;
+}
+.main-axis-4 .child {
+	width: 120px;
+	height: 60px;
+}
+
+/* 3.5. Образец 5 */
+.main-axis-5 .parent {
+	flex-direction: column-reverse;
+	justify-content: flex-end;
+}
+.main-axis-5 .child {
+	width: 120px;
+	height: 60px;
+}
+
+
+/* 4. align-items */
+
+/* 4.1. Образец 1 */
+.cross-axis-1 .parent {
+	flex-direction: column-reverse;
+	justify-content: flex-end;
+	align-items: flex-end;
+}
+.cross-axis-1 .child {
+	width: 120px;
+	height: 60px;
+}
+
+/* 4.2. Образец 2 */
+.cross-axis-2 .parent {
+	flex-direction: row-reverse;
+	justify-content: flex-start;
+	align-items: flex-end;
+}
+.cross-axis-2 .child {
+	width: 120px;
+	height: 60px;
+}
+
+/* 4.3. Образец 3 */
+.cross-axis-3 .parent {
+	flex-direction: column-reverse;
+	justify-content: flex-end;
+	align-items: flex-start;
+}
+.cross-axis-3 .child {
+	width: 120px;
+	height: 60px;
+}
+
+/* 4.4. Образец 4 */
+.cross-axis-4 .parent {
+	flex-direction: column-reverse;
+	justify-content: flex-start;
+	align-items: flex-end;
+}
+.cross-axis-4 .child {
+	width: 120px;
+	height: 60px;
+}
+
+/* 4.5. Образец 5 */
+.cross-axis-5 .parent {
+	flex-direction: row;
+	justify-content: flex-start;
+	align-items: flex-end;
+}
+.cross-axis-5 .child {
+	width: 120px;
+	height: 60px;
+}
+
+/* 4.6. Образец 6 */
+.cross-axis-6 .parent {
+	flex-direction: row;
+	justify-content: center;
+	align-items: flex-start;
+}
+.cross-axis-6 .child {
+	width: 120px;
+	height: 60px;
+}
+
+/* 4.7. Образец 7 */
+.cross-axis-7 .parent {
+	flex-direction: row;
+	justify-content: center;
+	align-items: flex-end;
+}
+.cross-axis-7 .child {
+	width: 120px;
+	height: 60px;
+}
+
+
+/* 5. align-items: center */
+
+/* 5.1. Образец 1 */
+.center-1 .parent {
+	flex-direction: row;
+	justify-content: center;
+	align-items: center;
+}
+.center-1 .child {
+	width: 120px;
+	height: 60px;
+}
+
+/* 5.2. Образец 2 */
+.center-2 .parent {
+	flex-direction: row-reverse;
+	justify-content: center;
+	align-items: center;
+}
+.center-2 .child {
+	width: 120px;
+	height: 60px;
+}
+
+/* 5.3. Образец 3 */
+.center-3 .parent {
+	flex-direction: row;
+	justify-content: flex-end;
+	align-items: center;
+}
+.center-3 .child {
+	width: 120px;
+	height: 60px;
+}
+
+/* 5.4. Образец 4 */
+.center-4 .parent {
+	flex-direction: row;
+	justify-content: space-between;
+	align-items: center;
+}
+.center-4 .child {
+	width: 120px;
+	height: 60px;
+}
+
+/* 5.5. Образец 5 */
+.center-5 .parent {
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+}
+.center-5 .child {
+	width: 120px;
+	height: 60px;
+}
+
+/* 5.6. Образец 6 */
+.center-6 .parent {
+	flex-direction: column-reverse;
+	justify-content: center;
+	align-items: center;
+}
+.center-6 .child {
+	width: 120px;
+	height: 60px;
+}
+
+
+/* 6. align-items: stretch */
+
+/* 6.1. Образец 1 */
+.stretch-1 .parent {
+	flex-direction: row;
+	justify-content: center;
+	align-items: stretch;
+}
+.stretch-1 .child {
+	width: 120px;
+}
+
+/* 6.2. Образец 2 */
+.stretch-2 .parent {
+	flex-direction: column;
+	justify-content: center;
+	align-items: stretch;
+}
+.stretch-2 .child {
+	height: 40px;
+}
+
+/* 6.3. Образец 3 */
+.stretch-3 .parent {
+	flex-direction: column;
+	justify-content: space-between;
+	align-items: stretch;
+}
+.stretch-3 .child {
+	height: 40px;
+}
+
+
+/* 7. align-self */
+
+/* 7.1. Образец 1 */
+.element-1 .parent {
+	flex-direction: row;
+	justify-content: center;
+	align-items: center;
+}
+.element-1 .child {
+	width: 100px;
+	height: 60px;
+}
+.element-1 .elem {
+	align-self: flex-end; /* средний — вниз */
+}
+
+/* 7.2. Образец 2 */
+.element-2 .parent {
+	flex-direction: row;
+	justify-content: center;
+	align-items: stretch;
+}
+.element-2 .child {
+	width: 100px;
+}
+.element-2 .elem {
+	align-self: center; /* средний */
+}
+
+/* 7.3. Образец 3 */
+.element-3 .parent {
+	flex-direction: column;
+	justify-content: center;
+	align-items: flex-start;
+}
+.element-3 .child {
+	width: 100px;
+	height: 60px;
+}
+.element-3 .elem {
+	align-self: center; /* средний */
+}
+
+
+/* 8. Практика */
+
+/* 8.1. Образец 1 */
+.practicum-1 .parent {
+	flex-direction: row;
+	justify-content: space-evenly;
+	align-items: flex-end;
+}
+.practicum-1 .child {
+	width: 120px;
+	height: 60px;
+}
+
+/* 8.2. Образец 2 */
+.practicum-2 .parent {
+	flex-direction: column;
+	justify-content: center;
+	align-items: flex-start;
+}
+.practicum-2 .child {
+	width: 120px;
+	height: 60px;
+}
+
+/* 8.3. Образец 3 */
+.practicum-3 .parent {
+	flex-direction: column;
+	justify-content: center;
+	align-items: flex-end;
+}
+.practicum-3 .child {
+	width: 120px;
+	height: 60px;
+}
+
+/* 8.4. Образец 4 */
+.practicum-4 .parent {
+	flex-direction: column-reverse;
+	justify-content: center;
+	align-items: flex-end;
+}
+.practicum-4 .child {
+	width: 120px;
+	height: 60px;
+}
+
+/* 8.5. Образец 5 */
+.practicum-5 .parent {
+	flex-direction: column-reverse;
+	justify-content: center;
+	align-items: flex-start;
+}
+.practicum-5 .child {
+	width: 120px;
+	height: 60px;
+}
+
+/* 8.6. Образец 6 */
+.practicum-6 .parent {
+	flex-direction: column;
+	justify-content: space-between;
+	align-items: flex-start;
+}
+.practicum-6 .child {
+	width: 120px;
+	height: 60px;
+}
+
+/* 8.7. Образец 7 */
+.practicum-7 .parent {
+	flex-direction: row;
+	justify-content: space-between;
+	align-items: flex-end;
+}
+.practicum-7 .child {
+	width: 120px;
+	height: 60px;
+}
+
+/* 8.8. Образец 8 */
+.practicum-8 .parent {
+	flex-direction: column-reverse;
+	justify-content: space-between;
+	align-items: flex-end;
+}
+.practicum-8 .child {
+	width: 120px;
+	height: 60px;
+}
+
+/* 8.9. Образец 9 */
+.practicum-9 .parent {
+	flex-direction: row;
+	justify-content: space-around;
+	align-items: flex-end;
+}
+.practicum-9 .child {
+	width: 120px;
+	height: 60px;
+}
+
+
+/* 9. order */
+
+/* 9.1. order */
+.order .parent {
+	flex-direction: row;
+}
+.order .child {
+	width: 120px;
+	height: 60px;
+	text-align: center;
+}
+.order .elem1 {
+	order: 3;
+}
+.order .elem2 {
+	order: 1;
+}
+.order .elem3 {
+	order: 2;
+}

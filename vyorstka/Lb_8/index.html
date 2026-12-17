@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Практика: Флексбоксы</title>
+	<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<h1>Практика по модулю "Флексбоксы"</h1>
+
+<h2>1. Главная и поперечная оси</h2>
+<p>Ответы на вопросы по теории:</p>
+<ol>
+	<li>Главная ось горизонтальна — поперечная ось направлена вертикально, сверху вниз.</li>
+	<li>Главная ось вертикальна — поперечная ось направлена горизонтально, слева направо.</li>
+	<li>Поперечная ось направлена направо — главная ось может быть направлена вниз или вверх.</li>
+	<li>Поперечная ось направлена вниз — главная ось может быть направлена вправо или влево.</li>
+	<li>Поперечная ось не может быть направлена справа налево.</li>
+	<li>Поперечная ось не может быть направлена снизу вверх.</li>
+	<li>flex-direction: row — главная ось слева направо, поперечная сверху вниз.</li>
+	<li>flex-direction: column — главная ось сверху вниз, поперечная слева направо.</li>
+	<li>flex-direction: row-reverse — главная ось справа налево, поперечная сверху вниз.</li>
+	<li>flex-direction: column-reverse — главная ось снизу вверх, поперечная слева направо.</li>
+</ol>
+
+<h2>2. Направление осей</h2>
+<h3>2.1. Размещение в ряд (row)</h3>
+<div class="direction">
+	<div class="parent">
+		<div class="child"></div>
+		<div class="child"></div>
+		<div class="child"></div>
+	</div>
+</div>
+
+<h3>2.2. Размещение в колонку (column)</h3>
+<div class="column-direction">
+	<div class="parent">
+		<div class="child"></div>
+		<div class="child"></div>
+		<div class="child"></div>
+	</div>
+</div>
+
+<h3>2.3. Перевёрнутый ряд (row-reverse)</h3>
+<div class="row-reverse">
+	<div class="parent">
+		<div class="child"></div>
+		<div class="child"></div>
+		<div class="child"></div>
+	</div>
+</div>
+
+<h3>2.4. Перевёрнутая колонка (column-reverse)</h3>
+<div class="column-reverse">
+	<div class="parent">
+		<div class="child"></div>
+		<div class="child"></div>
+		<div class="child"></div>
+	</div>
+</div>
+
+<h2>3. Выравнивание по главной оси</h2>
+<h3>3.1. Образец 1</h3>
+<div class="main-axis-1">
+	<div class="parent">
+		<div class="child"></div>
+		<div class="child"></div>
+		<div class="child"></div>
+	</div>
+</div>
+
+<h3>3.2. Образец 2</h3>
+<div class="main-axis-2">
+	<div class="parent">
+		<div class="child"></div>
+		<div class="child"></div>
+		<div class="child"></div>
+	</div>
+</div>
+
+<h3>3.3. Образец 3</h3>
+<div class="main-axis-3">
+	<div class="parent">
+		<div class="child"></div>
+		<div class="child"></div>
+		<div class="child"></div>
+	</div>
+</div>
+
+<h3>3.4. Образец 4</h3>
+<div class="main-axis-4">
+	<div class="parent">
+		<div class="child"></div>
+		<div class="child"></div>
+		<div class="child"></div>
+	</div>
+</div>
+
+<h3>3.5. Образец 5</h3>
+<div class="main-axis-5">
+	<div class="parent">
+		<div class="child"></div>
+		<div class="child"></div>
+		<div class="child"></div>
+	</div>
+</div>
+
+<h2>4. Выравнивание по поперечной оси</h2>
+<h3>4.1. Образец 1</h3>
+<div class="cross-axis-1">
+	<div class="parent">
+		<div class="child"></div>
+		<div class="child"></div>
+		<div class="child"></div>
+	</div>
+</div>
+
+<h3>4.2. Образец 2</h3>
+<div class="cross-axis-2">
+	<div class="parent">
+		<div class="child"></div>
+		<div class="child"></div>
+		<div class="child"></div>
+	</div>
+</div>
+
+<h3>4.3. Образец 3</h3>
+<div class="cross-axis-3">
+	<div class="parent">
+		<div class="child"></div>
+		<div class="child"></div>
+		<div class="child"></div>
+	</div>
+</div>
+
+<h3>4.4. Образец 4</h3>
+<div class="cross-axis-4">
+	<div class="parent">
+		<div class="child"></div>
+		<div class="child"></div>
+		<div class="child"></div>
+	</div>
+</div>
+
+<h3>4.5. Образец 5</h3>
+<div class="cross-axis-5">
+	<div class="parent">
+		<div class="child"></div>
+		<div class="child"></div>
+		<div class="child"></div>
+	</div>
+</div>
+
+<h3>4.6. Образец 6</h3>
+<div class="cross-axis-6">
+	<div class="parent">
+		<div class="child"></div>
+		<div class="child"></div>
+		<div class="child"></div>
+	</div>
+</div>
+
+<h3>4.7. Образец 7</h3>
+<div class="cross-axis-7">
+	<div class="parent">
+		<div class="child"></div>
+		<div class="child"></div>
+		<div class="child"></div>
+	</div>
+</div>
+
+<h2>5. Значение center свойства align-items</h2>
+<h3>5.1. Образец 1</h3>
+<div class="center-1">
+	<div class="parent">
+		<div class="child"></div>
+		<div class="child"></div>
+		<div class="child"></div>
+	</div>
+</div>
+
+<h3>5.2. Образец 2</h3>
+<div class="center-2">
+	<div class="parent">
+		<div class="child"></div>
+		<div class="child"></div>
+		<div class="child"></div>
+	</div>
+</div>
+
+<h3>5.3. Образец 3</h3>
+<div class="center-3">
+	<div class="parent">
+		<div class="child"></div>
+		<div class="child"></div>
+		<div class="child"></div>
+	</div>
+</div>
+
+<h3>5.4. Образец 4</h3>
+<div class="center-4">
+	<div class="parent">
+		<div class="child"></div>
+		<div class="child"></div>
+		<div class="child"></div>
+	</div>
+</div>
+
+<h3>5.5. Образец 5</h3>
+<div class="center-5">
+	<div class="parent">
+		<div class="child"></div>
+		<div class="child"></div>
+		<div class="child"></div>
+	</div>
+</div>
+
+<h3>5.6. Образец 6</h3>
+<div class="center-6">
+	<div class="parent">
+		<div class="child"></div>
+		<div class="child"></div>
+		<div class="child"></div>
+	</div>
+</div>
+
+<h2>6. Значение stretch свойства align-items</h2>
+<h3>6.1. Образец 1</h3>
+<div class="stretch-1">
+	<div class="parent">
+		<div class="child"></div>
+		<div class="child"></div>
+		<div class="child"></div>
+	</div>
+</div>
+
+<h3>6.2. Образец 2</h3>
+<div class="stretch-2">
+	<div class="parent">
+		<div class="child"></div>
+		<div class="child"></div>
+		<div class="child"></div>
+	</div>
+</div>
+
+<h3>6.3. Образец 3</h3>
+<div class="stretch-3">
+	<div class="parent">
+		<div class="child"></div>
+		<div class="child"></div>
+		<div class="child"></div>
+	</div>
+</div>
+
+<h2>7. Выравнивание отдельного элемента (align-self)</h2>
+<h3>7.1. Образец 1</h3>
+<div class="element-1">
+	<div class="parent">
+		<div class="child"></div>
+		<div class="child elem"></div>
+		<div class="child"></div>
+	</div>
+</div>
+
+<h3>7.2. Образец 2</h3>
+<div class="element-2">
+	<div class="parent">
+		<div class="child"></div>
+		<div class="child elem"></div>
+		<div class="child"></div>
+	</div>
+</div>
+
+<h3>7.3. Образец 3</h3>
+<div class="element-3">
+	<div class="parent">
+		<div class="child"></div>
+		<div class="child elem"></div>
+		<div class="child"></div>
+	</div>
+</div>
+
+<h2>8. Практика на выравнивание по осям</h2>
+<h3>8.1. Образец 1</h3>
+<div class="practicum-1">
+	<div class="parent">
+		<div class="child"></div>
+		<div class="child"></div>
+		<div class="child"></div>
+	</div>
+</div>
+
+<h3>8.2. Образец 2</h3>
+<div class="practicum-2">
+	<div class="parent">
+		<div class="child"></div>
+		<div class="child"></div>
+		<div class="child"></div>
+	</div>
+</div>
+
+<h3>8.3. Образец 3</h3>
+<div class="practicum-3">
+	<div class="parent">
+		<div class="child"></div>
+		<div class="child"></div>
+		<div class="child"></div>
+	</div>
+</div>
+
+<h3>8.4. Образец 4</h3>
+<div class="practicum-4">
+	<div class="parent">
+		<div class="child"></div>
+		<div class="child"></div>
+		<div class="child"></div>
+	</div>
+</div>
+
+<h3>8.5. Образец 5</h3>
+<div class="practicum-5">
+	<div class="parent">
+		<div class="child"></div>
+		<div class="child"></div>
+		<div class="child"></div>
+	</div>
+</div>
+
+<h3>8.6. Образец 6</h3>
+<div class="practicum-6">
+	<div class="parent">
+		<div class="child"></div>
+		<div class="child"></div>
+		<div class="child"></div>
+	</div>
+</div>
+
+<h3>8.7. Образец 7</h3>
+<div class="practicum-7">
+	<div class="parent">
+		<div class="child"></div>
+		<div class="child"></div>
+		<div class="child"></div>
+	</div>
+</div>
+
+<h3>8.8. Образец 8</h3>
+<div class="practicum-8">
+	<div class="parent">
+		<div class="child"></div>
+		<div class="child"></div>
+		<div class="child"></div>
+	</div>
+</div>
+
+<h3>8.9. Образец 9</h3>
+<div class="practicum-9">
+	<div class="parent">
+		<div class="child"></div>
+		<div class="child"></div>
+		<div class="child"></div>
+	</div>
+</div>
+
+<h2>9. Порядок flex блоков</h2>
+<h3>9.1. Свойство order</h3>
+<div class="order">
+	<div class="parent">
+		<div class="child elem1">1</div>
+		<div class="child elem2">2</div>
+		<div class="child elem3">3</div>
+	</div>
+</div>
+
+</body>
+</html>

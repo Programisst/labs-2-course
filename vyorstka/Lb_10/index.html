@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Практика: Макеты сайтов</title>
+	<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<h1>Практика по модулю "Макеты сайтов"</h1>
+
+<h2>1. Схемы макетов</h2>
+<h3>1.1. Одноколоночный макет</h3>
+<div class="one-column">
+	<div class="wrapper">
+		<header>шапка сайта</header>
+		<div class="content">основной контент</div>
+		<footer>подвал сайта</footer>
+	</div>
+</div>
+
+<h3>1.2. Двухколоночный макет</h3>
+<div class="two-columns">
+	<div class="wrapper">
+		<header>шапка сайта</header>
+		<div class="container">
+			<div class="sidebar">боковая колонка</div>
+			<div class="content">основной контент</div>
+		</div>
+		<footer>подвал сайта</footer>
+	</div>
+</div>
+
+<h3>1.3. Трёхколоночный макет</h3>
+<div class="three-columns">
+	<div class="wrapper">
+		<header>шапка сайта</header>
+		<div class="container">
+			<div class="left">левая колонка</div>
+			<div class="content">основной контент</div>
+			<div class="right">правая колонка</div>
+		</div>
+		<footer>подвал сайта</footer>
+	</div>
+</div>
+
+<h3>1.4. Макет с несколькими врапперами</h3>
+<div class="multi-wrappers">
+	<header>
+		<div class="wrapper">шапка сайта</div>
+	</header>
+	<div class="middle">
+		<div class="wrapper">основной контент</div>
+	</div>
+	<footer>
+		<div class="wrapper">подвал сайта</div>
+	</footer>
+</div>
+
+<h2>2. Теги макета</h2>
+<h3>2.1. Основные теги макета: header, nav, aside, main, footer</h3>
+<div class="semantic-tags">
+	<div class="wrapper">
+		<header>
+			<nav class="menu">
+				<a href="#">главная</a>
+				<a href="#">блог</a>
+				<a href="#">контакты</a>
+			</nav>
+		</header>
+		<div class="container">
+			<aside>боковая колонка</aside>
+			<main>основной контент</main>
+		</div>
+		<footer>подвал сайта</footer>
+	</div>
+</div>
+
+<h3>2.2. Тег section для секций</h3>
+<div class="section-tags">
+	<div class="wrapper">
+		<header>
+			<div class="logo">
+				логотип
+			</div>
+			<nav class="menu">
+				<a href="#">главная</a>
+				<a href="#">блог</a>
+				<a href="#">контакты</a>
+			</nav>
+		</header>
+		<div class="container">
+			<aside>
+				<section>секция</section>
+				<section>секция</section>
+			</aside>
+			<main>
+				<h1>Заголовок страницы</h1>
+				<section>
+					<h2>Первая секция</h2>
+					<p>Первый абзац первой секции.</p>
+					<p>Второй абзац первой секции.</p>
+				</section>
+				<section>
+					<h2>Вторая секция</h2>
+					<p>Первый абзац второй секции.</p>
+					<p>Второй абзац второй секции.</p>
+				</section>
+			</main>
+		</div>
+		<footer>подвал сайта</footer>
+	</div>
+</div>
+
+<h2>3. Создание меню</h2>
+<h3>3.1. Горизонтальное меню</h3>
+<div class="menu-1">
+	<div class="menu">
+		<a href="#" class="active">главная</a>
+		<a href="#">блог</a>
+		<a href="#">фото</a>
+		<a href="#">о нас</a>
+		<a href="#">контакты</a>
+	</div>
+</div>
+
+<h3>3.2. Вертикальное меню</h3>
+<div class="menu-2">
+	<div class="menu">
+		<a href="#" class="active">главная</a>
+		<a href="#">блог</a>
+		<a href="#">фото</a>
+		<a href="#">о нас</a>
+		<a href="#">контакты</a>
+	</div>
+</div>
+
+<h3>3.3. Меню на сплошной подложке</h3>
+<div class="menu-3">
+	<div class="menu">
+		<a href="#" class="active">главная</a>
+		<a href="#">блог</a>
+		<a href="#">фото</a>
+		<a href="#">о нас</a>
+		<a href="#">контакты</a>
+	</div>
+</div>
+
+<h2>4. Практика на макетах</h2>
+<ul>
+	<li><a href="practicum-1/index.html">Макет 1</a></li>
+	<li><a href="practicum-2/index.html">Макет 2</a></li>
+</ul>
+
+</body>
+</html>

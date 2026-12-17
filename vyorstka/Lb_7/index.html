@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Практика: Обтекание float</title>
+	<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<h1>Практика по модулю "Обтекание float"</h1>
+
+<h2>1. Введение в свойство float</h2>
+<div class="text-600">
+	<img class="img-left" src="img.png" alt="картинка">
+	Пример длинного текста для проверки оформления блока. Он специально сделан достаточно объёмным, чтобы строки переносились и было видно, как работает обтекание, отступы и выравнивание по ширине.<img class="img-right" src="img.png" alt="картинка">
+	Пример длинного текста для проверки оформления блока. Он специально сделан достаточно объёмным, чтобы строки переносились и было видно, как работает обтекание, отступы и выравнивание по ширине.</div>
+
+<div class="clearfix"></div>
+
+<h2>2. Свойство float для блоков</h2>
+<div class="parent text-600-center">
+	<div class="box-right"></div>
+	Пример длинного текста для проверки оформления блока. Он специально сделан достаточно объёмным, чтобы строки переносились и было видно, как работают отступы и выравнивание.
+</div>
+
+<h2>3. Свойство float и несколько блоков</h2>
+<div class="parent text-800-center">
+	<div class="box-right-wide">блок 1</div>
+	<div class="box-right-wide">блок 2</div>
+	Пример длинного текста для проверки оформления блока. Он специально сделан достаточно объёмным, чтобы строки переносились и было видно, как работают отступы и выравнивание.
+</div>
+
+<h2>4. Свойство float и родитель без текста</h2>
+
+<p>Образец 1 — блоки плавают влево:</p>
+<div class="parent">
+	<div class="box-left-small">блок 1</div>
+	<div class="box-left-small">блок 2</div>
+	<div class="box-left-small">блок 3</div>
+	<div class="box-left-small">блок 4</div>
+	<div class="box-left-small">блок 5</div>
+	<div class="clearfix"></div>
+</div>
+
+<p>Образец 2 — блоки плавают вправо:</p>
+<div class="parent">
+	<div class="box-right-small">блок 1</div>
+	<div class="box-right-small">блок 2</div>
+	<div class="box-right-small">блок 3</div>
+	<div class="box-right-small">блок 4</div>
+	<div class="box-right-small">блок 5</div>
+	<div class="clearfix"></div>
+</div>
+
+</body>
+</html>

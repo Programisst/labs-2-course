@@ -1,0 +1,232 @@
+/* 1. Подключение CSS */
+.main p {
+	color: red; /* цвет текста */
+}
+
+
+/* 2. Цвет словом */
+.main h1 {
+	color: green; /* цвет задан словом */
+}
+.main h2 {
+	color: blue;
+}
+.main h3 {
+	color: red;
+}
+
+
+/* 3. HEX и RGB */
+.main .hex {
+	color: #8B0000; /* тёмно-красный */
+}
+.main .rgb {
+	color: rgb(25, 25, 112); /* тёмно-синий */
+}
+
+
+/* 4. Красная строка */
+.main .indent {
+	text-indent: 30px; /* красная строка */
+	width: 400px;
+}
+
+
+/* 5. Тип шрифта */
+.main .font-arial {
+	font-family: Arial;
+}
+.main .font-times {
+	font-family: 'Times New Roman'; /* в кавычках */
+}
+.main .font-verdana {
+	font-family: Verdana;
+}
+.main .font-georgia {
+	font-family: Georgia;
+}
+.main .font-courier {
+	font-family: 'Courier New';
+}
+.main .font-comic {
+	font-family: 'Comic Sans MS';
+}
+.main .font-tahoma {
+	font-family: Tahoma;
+}
+
+
+/* 6. Размер шрифта */
+.main .size-12 {
+	font-size: 12px;
+}
+.main .size-16 {
+	font-size: 16px; /* по умолчанию */
+}
+.main .size-24 {
+	font-size: 24px;
+}
+
+
+/* 7. Жирность */
+.main .bold {
+	font-weight: bold; /* жирный */
+}
+.main .normal {
+	font-weight: normal; /* обычный */
+}
+
+
+/* 8. Курсив (font-style) */
+.main .italic {
+	font-style: italic;
+}
+
+
+/* 9. Межстрочный интервал */
+.main .line-height-px {
+	font-size: 30px;
+	line-height: 45px; /* межстрочный */
+	width: 400px;
+}
+
+
+/* 10. line-height без единиц */
+.main .line-height-num {
+	font-size: 30px;
+	line-height: 1.5; /* = 45px */
+	width: 400px;
+}
+
+
+/* 11. Подчёркивание */
+.main .underline {
+	font-size: 18px;
+	font-family: Arial;
+	text-decoration: underline; /* линия снизу */
+}
+
+
+/* 12. Надчёркивание */
+.main .overline {
+	color: red;
+	font-size: 20px;
+	text-decoration: overline; /* линия сверху */
+}
+
+
+/* 13. Перечёркивание текста */
+.main .line-through {
+	color: green;
+	font-size: 18px;
+	text-decoration: line-through; /* линия посередине */
+}
+
+
+/* 14. Отмена эффектов */
+.main .size-18 {
+	font-size: 18px;
+}
+.main .no-underline {
+	color: red;
+	text-decoration: none; /* без подчёркивания */
+}
+
+
+/* 15. Свойство-сокращение font */
+.main .font-1 {
+	font: 13px/20px 'Times New Roman'; /* размер/интервал шрифт */
+}
+.main .font-2 {
+	width: 300px;
+	color: red;
+	font: bold 40px Arial;
+}
+.main .font-3 {
+	text-indent: 50px;
+	font: italic bold 40px/60px Arial;
+}
+
+
+/* 16. Ширина и высота */
+.main .width-300 {
+	width: 300px;
+}
+.main .cell {
+	width: 400px;
+	height: 300px;
+}
+
+
+/* 17. Выравнивание текста */
+.main .align-left {
+	text-align: left; /* по левому краю */
+	width: 400px;
+}
+.main .align-center {
+	text-align: center; /* по центру */
+	width: 400px;
+}
+.main .align-right {
+	text-align: right; /* по правому краю */
+	width: 400px;
+}
+.main .align-justify {
+	text-align: justify; /* по ширине */
+	width: 400px;
+}
+
+
+/* 18. Практика выравнивание */
+.alignment h1 {
+	text-align: right;
+}
+.alignment h2 {
+	text-align: center;
+	width: 300px;}
+.alignment table {
+	width: 500px;
+}
+.alignment th {
+	text-align: left; /* слева */
+}
+.alignment td {
+	text-align: center; /* по центру */
+}
+.alignment p {
+	width: 300px;
+	text-align: justify;
+}
+
+
+/* 19. Практика */
+.practicum h1, .practicum h2 {
+	width: 500px; /* общее */
+	text-align: center;
+}
+.practicum h1 {
+	color: blue;
+	font-size: 40px;
+}
+.practicum h2 {
+	color: green;
+	font-weight: normal; /* не жирный */
+	font-size: 30px;
+}
+.practicum p {
+	width: 500px;
+	text-align: justify;
+	font-size: 16px;
+	line-height: 25px;
+	font-family: Arial;
+	text-indent: 40px; /* красная строка */
+}
+.practicum ul {
+	width: 400px;
+	text-align: justify;
+	font-size: 16px;
+	line-height: 20px;
+}
+.practicum i {
+	color: green; /* зелёный курсив */
+}

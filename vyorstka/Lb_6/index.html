@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Практика: Позиционирование</title>
+	<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<h1>Практика по модулю "Позиционирование"</h1>
+
+<h2>1. Абсолютное позиционирование</h2>
+<h3>1.1. Образец 1: блоки по диагонали</h3>
+<!-- styles.css → 1.1 .absolute-1 -->
+<div class="absolute-1">
+	<div class="elem1"></div>
+	<div class="elem2"></div>
+	<div class="elem3"></div>
+</div>
+
+<h3>1.2. Образец 2: блоки в ряд</h3>
+<!-- styles.css → 1.2 .absolute-2 -->
+<div class="absolute-2">
+	<div class="elem1"></div>
+	<div class="elem2"></div>
+	<div class="elem3"></div>
+</div>
+
+<h3>1.3. Образец 3: блоки с наложением</h3>
+<!-- styles.css → 1.3 .absolute-3 -->
+<div class="absolute-3">
+	<div class="elem1"></div>
+	<div class="elem2"></div>
+	<div class="elem3"></div>
+</div>
+
+<h3>1.4. Образец 4: цветные блоки с наложением</h3>
+<!-- styles.css → 1.4 .absolute-4 -->
+<div class="absolute-4">
+	<div class="elem1"></div>
+	<div class="elem2"></div>
+	<div class="elem3"></div>
+</div>
+
+<h2>2. Относительное позиционирование</h2>
+<h3>2.1. Смещение блока относительно исходного места</h3>
+<!-- styles.css → 2.1 .relative -->
+<div class="relative">
+	<div class="elem1"></div>
+	<div class="elem2"></div>
+	<div class="elem3"></div>
+	text text text
+</div>
+
+<h2>3. Позиционирование относительно родителя</h2>
+<h3>3.1. Образец 1: блок внутри родителя</h3>
+<!-- styles.css → 3.1 .parent-1 -->
+<div class="parent-1">
+	<div class="wrapper">
+		<div class="elem1"></div>
+	</div>
+</div>
+
+<h3>3.2. Образец 2: блоки по углам</h3>
+<!-- styles.css → 3.2 .parent-2 -->
+<div class="parent-2">
+	<div class="wrapper">
+		<div class="elem1"></div>
+		<div class="elem2"></div>
+	</div>
+</div>
+
+<h3>3.3. Образец 3: круги в столбик</h3>
+<!-- styles.css → 3.3 .parent-3 -->
+<div class="parent-3">
+	<div class="wrapper">
+		<div class="elem1"></div>
+		<div class="elem2"></div>
+		<div class="elem3"></div>
+	</div>
+</div>
+
+<h3>3.4. Образец 4: смайлик 500px</h3>
+<!-- styles.css → 3.4 .parent-4 -->
+<div class="parent-4">
+	<div class="wrapper">
+		<div class="eye1"></div>
+		<div class="eye2"></div>
+		<div class="noise"></div>
+		<div class="mouth"></div>
+	</div>
+</div>
+
+<h3>3.5. Образец 5: смайлик 400px</h3>
+<!-- styles.css → 3.5 .parent-5 -->
+<div class="parent-5">
+	<div class="wrapper">
+		<div class="eye1"></div>
+		<div class="eye2"></div>
+		<div class="noise"></div>
+		<div class="mouth1"></div>
+		<div class="mouth2"></div>
+	</div>
+</div>
+
+<h2>4. Позиционирование относительно абсолютного родителя</h2>
+<h3>4.1. Блоки в углах абсолютного родителя</h3>
+<!-- styles.css → 4.1 .absolute-parent -->
+<div class="absolute-parent">
+	<div class="wrapper">
+		<div class="elem1"></div>
+		<div class="elem2"></div>
+	</div>
+</div>
+
+<h2>5. Отрицательные значения при позиционировании</h2>
+<h3>5.1. Блоки за границами родителя</h3>
+<!-- styles.css → 5.1 .negative-values -->
+<div class="negative-values">
+	<div class="wrapper">
+		<div class="elem1"></div>
+		<div class="elem2"></div>
+	</div>
+</div>
+
+<h2>6. Регулирование наложения по оси Z</h2>
+<h3>6.1. Образец 1: z-index у среднего блока</h3>
+<!-- styles.css → 6.1 .z-index-1 -->
+<div class="z-index-1">
+	<div class="elem1"></div>
+	<div class="elem2"></div>
+	<div class="elem3"></div>
+</div>
+
+<h3>6.2. Образец 2: два z-index</h3>
+<!-- styles.css → 6.2 .z-index-2 -->
+<div class="z-index-2">
+	<div class="elem1"></div>
+	<div class="elem2"></div>
+	<div class="elem3"></div>
+</div>
+
+<h3>6.3. Отрицательный z-index</h3>
+<!-- styles.css → 6.3 .z-index-negative -->
+<div class="z-index-negative">
+	<div class="elem1"></div>
+	<div class="elem2"></div>
+	<div class="elem3"></div>
+</div>
+
+<h2>7. Центрирование через абсолют</h2>
+<h3>7.1. Отступы по 100px со всех сторон</h3>
+<!-- styles.css → 7.1 .centering-1 -->
+<div class="centering-1">
+	<div class="elem"></div>
+</div>
+
+<h3>7.2. Разные отступы со всех сторон</h3>
+<!-- styles.css → 7.2 .centering-2 -->
+<div class="centering-2">
+	<div class="elem"></div>
+</div>
+
+<h2>8. Фиксированное позиционирование</h2>
+<h3>8.1. Блок, закреплённый при прокрутке</h3>
+<!-- styles.css → 8.1 .fixed -->
+<div class="fixed">
+	<div class="elem">Этот блок не двигается при прокрутке</div>
+	<p>Прокрутите страницу вниз, чтобы увидеть работу fixed.</p>
+</div>
+
+<h2>9. Блок на всю ширину экрана</h2>
+<h3>9.1. Растягивание блока на весь экран</h3>
+<!-- styles.css → 9.1 .full-width -->
+<div class="full-width">
+	<div class="elem"></div>
+</div>
+
+</body>
+</html>

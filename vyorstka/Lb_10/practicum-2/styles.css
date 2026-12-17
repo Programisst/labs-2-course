@@ -1,0 +1,181 @@
+@charset "UTF-8";
+/* Практика 2 */
+
+
+/* Сброс отступов браузера */
+body,
+p,
+h1,
+h2,
+ul {
+	margin: 0; /* убираем стандартные отступы */
+	padding: 0;
+}
+
+body {
+	background-color: #EBEBEB; /* светло-серый фон страницы */
+	font-family: sans-serif;
+}
+
+
+/* Враппер */
+.wrapper {
+	display: flex; /* в ряд */
+	flex-wrap: wrap; /* перенос */
+	background-color: #ffffff; /* белая подложка */
+	width: 1100px; /* ширина сайта */
+	margin: 0 auto; /* по центру */
+}
+
+.footer-center {
+	width: 1100px;
+	margin: 0 auto;
+}
+
+
+/* Шапка и меню */
+header,
+footer {
+	background-color: #242424; /* тёмный фон */
+}
+
+nav {
+	min-height: 50px;
+	display: flex; /* в ряд */
+	align-items: center; /* по центру высоты */
+	width: 1100px;
+	margin: 0 auto;
+}
+
+nav a {
+	display: block; /* блочная ссылка */
+	padding: 0 20px;
+	font-size: 19px;
+	box-sizing: border-box;
+}
+
+nav a:link,
+nav a:visited {
+	color: #ffffff; /* белые ссылки */
+	text-decoration: none;
+}
+
+nav a:hover,
+nav a.active {
+	background-color: #585858; /* серая подсветка */
+	line-height: 50px; /* высота подсветки */
+}
+
+
+/* Боковые колонки */
+aside {
+	width: 300px;
+	display: flex;
+	flex-direction: column; /* содержимое в столбик */
+	padding: 20px 20px 0 20px; /* верх право низ лево */
+	box-sizing: border-box;
+
+}
+
+aside h2 {
+	font-size: 17px;
+	margin-bottom: 10px;
+}
+
+aside p,
+aside li {
+	font-size: 13px;
+	text-align: justify; /* по ширине */
+	margin: 0 0 10px 0;
+}
+
+aside ul {
+	list-style-type: none /* список без точек */
+}
+
+
+/* Контент */
+main {
+	min-height: 600px;
+	padding: 20px 0;
+	text-align: justify;
+	width: 495px;
+	box-sizing: border-box;
+}
+
+main h1 {
+	font-size: 21px;
+}
+
+main h2 {
+	font-size: 19px;
+	margin: 20px 0;
+}
+
+main p {
+	font-size: 13px;
+	margin: 10px 0;
+}
+
+main img {
+	width: 495px; /* на всю ширину */
+	height: 375px;
+}
+
+
+/* Подвал */
+footer {
+	display: flex;
+	flex-direction: column; /* в столбик */
+	font-size: 13px;
+	text-align: center;
+	color: #ffffff;
+	min-height: 281px;
+}
+
+.footer-center {
+	display: flex; /* блоки в ряд */
+	flex-wrap: wrap;
+	justify-content: space-between; /* разнесены по ширине */
+	padding-top: 30px;
+	box-sizing: border-box;
+}
+
+.copyright {
+	min-height: 50px;
+	display: flex;
+	justify-content: center; /* по центру */
+	align-items: center;
+}
+
+
+/* Картинки */
+aside img {
+	height: 168px;
+	width: 270px;
+	display: inline-block;
+	margin: 10px 0;
+}
+
+
+/* Блоки в подвале */
+.footer-wrp {
+	width: 250px;
+	background-color: #EBEBEB; /* светло-серый блок */
+	color: #000000; /* чёрный текст */
+	min-height: 200px;
+	display: flex;
+	flex-direction: column;
+}
+
+.footer-wrp hr {
+	width: 248px; /* линия-разделитель внутри блока */
+}
+
+.footer-wrp h2 {
+	margin: 15px 0 10px 0;
+}
+
+.footer-center p {
+	font-size: 12px;
+}

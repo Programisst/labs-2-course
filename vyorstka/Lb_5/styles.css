@@ -1,0 +1,286 @@
+/* 2. display */
+.inline {
+	display: inline; /* строчный */
+}
+.block-link {
+	display: block; /* блочный */
+	width: 200px;
+	height: 50px;
+	border: 1px solid green;
+}
+
+
+/* 3. margin */
+/* внешний отступ */
+.margin-parent {
+	width: 400px;
+	border: 1px dashed blue;
+}
+.margin-50 {
+	margin: 50px; /* со всех сторон */
+	height: 300px;
+	border: 1px solid orange;
+}
+.margin-25 {
+	margin: 25px;
+	border: 1px dashed green;
+}
+.margin-25-inner {
+	margin: 25px;
+	height: 200px;
+	border: 1px solid red;
+}
+
+
+/* 4. margin по сторонам */
+.sides-parent {
+	width: 200px;
+	border: 1px solid red;
+}
+.sides-1 {
+	margin-top: 50px;
+	margin-right: 50px;
+	margin-bottom: 100px;
+	margin-left: 50px;
+	height: 100px;
+	border: 1px solid green;
+}
+.sides-2 {
+	margin-top: 50px;
+	margin-right: 25px;
+	margin-bottom: 50px;
+	margin-left: 25px;
+	height: 100px;
+	border: 1px solid green;
+}
+.sides-3 {
+	margin-top: 20px;
+	margin-right: 70px;
+	margin-bottom: 20px;
+	margin-left: 70px;
+	height: 100px;
+	border: 1px solid green;
+}
+
+
+/* 5. margin два значения */
+/* общий для 5–7 */
+.values-parent {
+	width: 200px;
+	border: 1px solid orange;
+}
+.two-1 {
+	margin: 100px 50px; /* верх-низ, бока */
+	height: 50px;
+	border: 1px dashed blue;
+}
+.two-2 {
+	margin: 25px 50px; /* верх-низ, бока */
+	height: 50px;
+	border: 1px dashed blue;
+}
+
+
+/* 6. margin три значения */
+.values-parent-wide {
+	width: 400px;
+	border: 1px solid orange;
+}
+.three-1 {
+	margin: 100px 50px 30px; /* верх, бока, низ */
+	height: 50px;
+	border: 1px dashed blue;
+}
+.three-2 {
+	margin: 30px 100px 50px; /* верх, бока, низ */
+	height: 50px;
+	border: 1px dashed blue;
+}
+
+
+/* 7. margin четыре значения */
+.four {
+	margin: 25px 50px 100px 10px; /* по часовой */
+	height: 50px;
+	border: 1px dashed blue;
+}
+
+
+/* 8. padding */
+/* внутренний отступ */
+.justify {
+	text-align: justify; /* по ширине */
+}
+.padding-50 {
+	width: 200px;
+	padding: 50px;
+	border: 1px solid red;
+}
+
+
+/* 9. padding по сторонам */
+.padding-sides {
+	width: 200px;
+	padding-top: 50px;
+	padding-right: 30px;
+	padding-bottom: 100px;
+	padding-left: 30px;
+	border: 1px solid red;
+}
+
+
+/* 10. padding значения */
+.padding-four {
+	width: 300px;
+	padding: 10px 20px 30px 40px; /* верх право низ лево */
+	border: 1px solid red;
+}
+.padding-two {
+	width: 300px;
+	padding: 60px 30px; /* верх-низ, лево-право */
+	border: 1px solid red;
+}
+.padding-three {
+	width: 300px;
+	padding: 10px 20px 40px; /* верх, лево-право, низ */
+	border: 1px solid red;
+}
+
+
+/* 11. box-sizing */
+.no-box-sizing {
+	width: 300px;
+	padding: 20px;
+	border: 5px solid red; /* итого 350 */
+}
+.with-box-sizing {
+	width: 300px;
+	padding: 20px;
+	border: 5px solid green;
+	box-sizing: border-box; /* ровно 300 */
+}
+
+
+/* 12. Блок по центру */
+.center-parent {
+	border: 1px solid red;
+}
+.center-block {
+	width: 100px;
+	height: 100px;
+	margin: 10px auto; /* по центру */
+	border: 1px solid green;
+}
+
+
+/* 13. Вправо */
+/* и в 17 */
+.right-parent {
+	padding: 10px 0;
+	text-align: right; /* вправо */
+	border: 1px solid red;
+}
+.right-parent-padding {
+	padding: 10px 20px 10px 0; /* отступ 20 справа */
+	text-align: right;
+	border: 1px solid red;
+}
+
+
+/* 14. По центру */
+/* и в 16 */
+.center-links {
+	padding: 10px 0;
+	text-align: center;
+	border: 1px solid red;
+}
+
+
+/* 15. inline-block */
+.inline-block {
+	display: inline-block; /* строчно-блочный */
+	width: 100px;
+	height: 100px;
+	border: 1px solid red;
+}
+
+
+/* 16. inline-block по центру */
+.inline-block-item {
+	display: inline-block; /* строчно-блочный */
+	padding: 10px;
+	border: 1px solid green;
+}
+
+
+/* 17. inline-block вправо */
+.with-margin {
+	margin-right: 20px;
+}
+.link-block {
+	display: inline-block;
+	width: 100px;
+	padding: 10px;
+	border: 1px solid green;
+}
+.text-center {
+	text-align: center;
+}
+
+
+/* 18. Флекс элементы */
+/* общий для 18–26 */
+.flex {
+	display: flex; /* в ряд */
+	border: 1px solid red;
+}
+.flex-item {
+	width: 100px;
+	height: 100px;
+	border: 1px solid green;
+}
+
+
+/* 19–22. justify-content */
+.flex-center {
+	justify-content: center; /* 19. по центру */
+}
+.flex-between {
+	justify-content: space-between; /* 20. по краям */
+}
+.flex-around {
+	justify-content: space-around; /* 21. отступ вокруг */
+}
+.flex-evenly {
+	justify-content: space-evenly; /* 22. равные промежутки */
+}
+
+
+/* 23. Размер родителя */
+.flex-size {
+	width: 500px;
+	height: 200px; /* высота */
+}
+.flex-size-item {
+	width: 100px;
+	border: 1px solid green;
+}
+
+
+/* 24. padding родителя */
+.flex-padding {
+	padding: 20px;
+}
+
+
+/* 25. margin детям */
+.flex-item-margin {
+	margin: 10px;
+}
+
+
+/* 26. inline-flex */
+.inline-flex {
+	display: inline-flex; /* строчный флекс */
+	border: 1px solid red;
+}

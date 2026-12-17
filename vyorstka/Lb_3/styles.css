@@ -1,0 +1,398 @@
+/* Общие стили */
+.demo {
+	margin-bottom: 22px; /* отступ между блоками */
+	padding: 10px; /* внутренний отступ */
+	border: 1px solid #696989; /* серо-фиолетовая рамка */
+}
+.demo h3 {
+	margin-top: 0;
+	font-size: 15px;
+	color: #696989;
+}
+.demo .answer {
+	margin: 6px 0 10px; /* отступы */
+	font-style: italic;
+	color: #444444; /* тёмно-серый */
+}
+
+
+/* 1. Виды селекторов */
+
+/* по id */
+#elem1 h2 {
+	color: blue;
+}
+
+/* по классу */
+.odd {
+	color: red;
+}
+.eve {
+	color: green;
+}
+
+/* тег + класс */
+h2.header {
+	color: orange;
+}
+
+/* несколько классов */
+.eee.zzz.ccc {
+	color: red;
+}
+
+/* потомки */
+#desc-demo ul i {
+	color: red;
+}
+
+/* дочерний */
+#child-demo > li > b {
+	color: red;
+}
+
+/* соседний */
+#sibling-demo #elem + li {
+	color: red;
+}
+
+/* родственный */
+#general-demo #elem2 ~ li {
+	color: green;
+}
+
+/* отрицание */
+#negation-demo li:not(.elem) {
+	color: blue;
+}
+
+/* «Селекторы атрибутов» */
+#attr-demo p[title] {
+	font-weight: bold; /* есть title */
+}
+#attr-demo a[href^="http://"] {
+	color: green; /* начинается с */
+}
+#attr-demo a[href$=".html"] {
+	color: orange; /* заканчивается на */
+}
+
+/* «Выборка концевых элементов» */
+#end-demo li:first-child {
+	color: red; /* первый */
+}
+#end-demo li:last-child {
+	color: green; /* последний */
+}
+
+/* третий элемент */
+#position-demo li:nth-child(3) {
+	color: red;
+}
+
+/* чётные/нечётные */
+#odd-even-demo li:nth-child(odd) {
+	color: red; /* odd — нечётные */
+}
+#odd-even-demo li:nth-child(even) {
+	color: green; /* even — чётные */
+}
+
+/* «Каждый третий элемент» */
+#every-third-demo li:nth-child(3n) {
+	color: red; /* каждый третий */
+}
+
+/* «Выборка единственного потомка» */
+#only-demo li:only-child {
+	color: red; /* единственный */
+}
+
+/* «Выборка пустых элементов» */
+#empty-demo li {
+	width: 100px;
+	padding: 3px;
+	margin-top: 10px;
+	border: 1px solid red;
+}
+#empty-demo li:empty {
+	border: 1px solid blue; /* пустой */
+}
+
+
+/* 2. Разбор селекторов */
+#a1 h2.zzz,
+#a2 h2 .zzz,
+#a3 .bbb.zzz,
+#a4 .bbb .zzz,
+#a5 .bbb.zzz.xxx,
+#a6 .bbb .zzz.xxx,
+#a7 .bbb.zzz .xxx,
+#a8 .bbb .zzz .xxx,
+#a9 #elem.bbb,
+#a10 #elem .bbb,
+#a11 h2.bbb.zzz,
+#a12 #elem.bbb.zzz,
+#a13 h2#elem.bbb
+{
+	color: red; /* красный */
+}
+
+
+/* 3. Комбинации селекторов */
+#t1 div p,
+#t2 div h2,
+#t3 #block p,
+#t4 #block h2,
+#t5 .bbb,
+#t6 #block .bbb,
+#t7 p.bbb,
+#t8 h2.bbb,
+#t9 #block p.bbb,
+#t10 .bbb, #t10 .xxx,
+#t11 p.bbb, #t11 h2.xxx,
+#t12 #block p.bbb, #t12 #block p.xxx,
+#t13 .fff,
+#t14 .fff p,
+#t15 p.fff,
+#t16 .fff .bbb,
+#t17 .fff h2.bbb
+{
+	color: red; /* красный */
+}
+
+
+/* 4. Группировка селекторов */
+
+/* g1 */
+#g1 h1, #g1 h2, #g1 h3 {
+	text-align: center;
+}
+
+/* g2 */
+#g2 h1, #g2 h2, #g2 h3 {
+	text-align: center; /* общее */
+}
+#g2 h2 {
+	color: blue;
+}
+#g2 h3 {
+	font-size: 16px;
+	color: red;
+}
+
+/* g3 */
+#g3 h1, #g3 h2, #g3 h3 {
+	text-align: center;
+	color: red;
+}
+#g3 h3 {
+	font-size: 16px;
+}
+
+/* g4 */
+#g4 .eee, #g4 .zzz {
+	line-height: 1.5;
+	font-family: Arial;
+}
+#g4 .eee {
+	font-size: 20px;
+}
+#g4 .zzz {
+	font-size: 30px;
+}
+
+/* g5 */
+#g5 .eee, #g5 .zzz, #g5 .ggg {
+	text-align: center;
+	font-family: Arial;
+}
+#g5 .eee {
+	font-size: 20px;
+}
+#g5 .zzz {
+	font-size: 30px;
+}
+#g5 .ggg {
+	font-size: 35px;
+}
+
+/* g6 */
+#g6 #block h1, #g6 #block h2 {
+	text-align: center;
+}
+
+/* g7 */
+#g7 #block h1, #g7 #block h2 {
+	text-align: center;
+}
+#g7 #block h1 {
+	font-size: 30px;
+}
+#g7 #block h2 {
+	font-size: 20px;
+}
+
+/* g8 */
+#g8 .xxx .kkk, #g8 .eee h2.zzz, #g8 #eee h2 {
+	text-align: center;
+}
+
+
+/* 5. Наследование */
+
+/* i1 */
+#i1 p {
+	color: blue;
+}
+
+/* i2 */
+#i2 p {
+	color: blue;
+}
+#i2 b {
+	color: red;
+}
+
+/* i3 */
+#i3 b {
+	color: red;
+}
+#i3 p {
+	color: blue;
+}
+
+/* i4 */
+#i4 ul {
+	color: blue;
+}
+
+/* i5 */
+#i5 ul {
+	color: blue;
+}
+#i5 li {
+	color: red;
+}
+
+/* i6 */
+#i6 ul {
+	color: blue;
+}
+
+/* i7 */
+#i7 i {
+	font-size: 25px;
+}
+
+/* i8 — нижнее главнее */
+#i8 h2 {
+	font-size: 20px;
+}
+#i8 h2 {
+	font-size: 30px; /* применится это */
+}
+
+/* i9 */
+#i9 h2 {
+	font-size: 20px;
+	color: green;
+}
+#i9 h2 {
+	font-size: 40px; /* цвет остаётся зелёным */
+}
+
+
+/* 6. div и span */
+
+/* d1 */
+#d1 div {
+	margin-bottom: 10px;
+	padding: 10px;
+	border: 1px solid green; /* рамка */
+}
+
+/* d2 */
+#d2 div {
+	margin-bottom: 10px;
+	padding: 10px;
+}
+#d2 div:nth-child(odd) {
+	background-color: #EBEBEB; /* светло-серый */
+}
+#d2 div:nth-child(even) {
+	background-color: #DDEEDD; /* светло-зелёный */
+}
+
+/* span */
+#s1 .xxx {
+	font-size: 30px;
+}
+
+/* * любой тег */
+#u1 main * p {
+	color: red;
+}
+
+/* «Селектор: #elem h2» */
+#id1 #elem h2 {
+	color: red;
+}
+
+/* «Селектор: #elem .text» */
+#id2 #elem .text {
+	color: red;
+}
+
+/* «Селектор: #elem p.text» */
+#id3 #elem p.text {
+	color: red;
+}
+
+/* «Селектор: #elem li.text» */
+#id4 #elem li.text {
+	color: red;
+}
+
+/* несколько классов */
+.success {
+	color: green;
+}
+.error {
+	color: red;
+}
+.large {
+	font-size: 30px;
+}
+.small {
+	font-size: 20px;
+}
+
+
+/* 6. Состояния ссылок */
+/* link visited hover active */
+
+/* l1 */
+#l1 a:link, #l1 a:visited {
+	color: skyblue; /* голубые */
+	text-decoration: none;
+}
+#l1 a:hover {
+	color: red; /* при наведении мыши */
+	text-decoration: underline;
+}
+
+/* l2 */
+#l2 a:link {
+	color: skyblue; /* не посещённая */
+}
+#l2 a:visited {
+	color: green; /* посещённая */
+}
+#l2 a:hover {
+	color: red; /* наведение */
+	text-decoration: none;
+}
+#l2 a:active {
+	color: black; /* в момент нажатия */
+}

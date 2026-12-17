@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Практика: Блочная модель</title>
+	<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<h1>Практика по модулю "Блочная модель"</h1>
+
+<h2>1. Блочная модель HTML тегов</h2>
+<p>
+	Теги p, h2, h3 — блочные элементы: занимают всю ширину родителя
+	и располагаются друг под другом.
+</p>
+<p>
+	Теги b, i, a — строчные элементы: занимают ширину своего содержимого
+	и располагаются в одну строку.
+</p>
+
+<h2>2. Работа со свойством display</h2>
+
+<p>Абзацы, которые ведут себя как строчные элементы:</p>
+<p class="inline">Первый абзац.</p>
+<p class="inline">Второй абзац.</p>
+<p class="inline">Третий абзац.</p>
+
+<p>Ссылки, которые ведут себя как блочные элементы:</p>
+<a class="block-link" href="#">Ссылка 1</a>
+<a class="block-link" href="#">Ссылка 2</a>
+<a class="block-link" href="#">Ссылка 3</a>
+
+<h2>3. Работа с отступами margin</h2>
+
+<p>Образец 1:</p>
+<div class="margin-parent">
+	<div class="margin-50"></div>
+</div>
+
+<p>Образец 2:</p>
+<div class="margin-parent">
+	<div class="margin-25">
+		<div class="margin-25-inner"></div>
+	</div>
+</div>
+
+<h2>4. Отступы margin для разных сторон</h2>
+
+<p>Образец 1:</p>
+<div class="sides-parent">
+	<div class="sides-1"></div>
+</div>
+
+<p>Образец 2:</p>
+<div class="sides-parent">
+	<div class="sides-2"></div>
+</div>
+
+<p>Образец 3:</p>
+<div class="sides-parent">
+	<div class="sides-3"></div>
+</div>
+
+<h2>5. Два значения в свойстве margin</h2>
+
+<p>Образец 1:</p>
+<div class="values-parent">
+	<div class="two-1"></div>
+</div>
+
+<p>Образец 2:</p>
+<div class="values-parent">
+	<div class="two-2"></div>
+</div>
+
+<h2>6. Три значения в свойстве margin</h2>
+
+<p>Образец 1:</p>
+<div class="values-parent">
+	<div class="three-1"></div>
+</div>
+
+<p>Образец 2:</p>
+<div class="values-parent-wide">
+	<div class="three-2"></div>
+</div>
+
+<h2>7. Четыре значения в свойстве margin</h2>
+<div class="values-parent">
+	<div class="four"></div>
+</div>
+
+<h2>8. Работа с отступами padding</h2>
+<div class="justify padding-50">
+	Пример длинного текста для проверки оформления блока. Он специально сделан достаточно объёмным, чтобы строки переносились и было видно, как работают отступы и выравнивание.
+</div>
+
+<h2>9. Отступы padding для разных сторон</h2>
+<div class="justify padding-sides">
+	Пример длинного текста для проверки оформления блока. Он специально сделан достаточно объёмным, чтобы строки переносились и было видно, как работают отступы и выравнивание.
+</div>
+
+<h2>10. Несколько значений в свойстве padding</h2>
+
+<p>Четыре параметра:</p>
+<div class="justify padding-four">
+	Пример длинного текста для проверки оформления блока. Он специально сделан достаточно объёмным, чтобы строки переносились и было видно, как работают отступы и выравнивание.
+</div>
+
+<p>Два параметра:</p>
+<div class="justify padding-two">
+	Пример длинного текста для проверки оформления блока. Он специально сделан достаточно объёмным, чтобы строки переносились и было видно, как работают отступы и выравнивание.
+</div>
+
+<p>Три параметра:</p>
+<div class="justify padding-three">
+	Пример длинного текста для проверки оформления блока. Он специально сделан достаточно объёмным, чтобы строки переносились и было видно, как работают отступы и выравнивание.
+</div>
+
+<h2>11. Отмена расширения элементов: box-sizing</h2>
+
+<p>Без box-sizing — реальная ширина 300px + отступы и границы:</p>
+<div class="no-box-sizing">
+	Блок без box-sizing
+</div>
+
+<p>С box-sizing: border-box — реальная ширина ровно 300px:</p>
+<div class="with-box-sizing">
+	Блок с box-sizing: border-box
+</div>
+
+<h2>12. Выравнивание блочных элементов по центру</h2>
+<div class="center-parent">
+	<div class="center-block"></div>
+	<div class="center-block"></div>
+</div>
+
+<h2>13. Выравнивание строчных элементов по правому краю</h2>
+
+<p>Ссылка прижата к правому краю:</p>
+<div class="right-parent">
+	<a href="#">ссылка</a>
+</div>
+
+<p>Ссылка с отступом от правого края через padding родителя:</p>
+<div class="right-parent-padding">
+	<a href="#">ссылка</a>
+</div>
+
+<h2>14. Центрирование нескольких строчных элементов</h2>
+<div class="center-links">
+	<a href="#">ссылка 1</a>
+	<a href="#">ссылка 2</a>
+	<a href="#">ссылка 3</a>
+</div>
+
+<h2>15. Несколько строчно-блочных элементов рядом</h2>
+<div class="inline-block">блок</div>
+<div class="inline-block">блок</div>
+<div class="inline-block">блок</div>
+
+<h2>16. Центрирование строчно-блочных элементов</h2>
+<div class="center-links">
+	<div class="inline-block-item">блок 1</div>
+	<div class="inline-block-item">блок 2</div>
+	<div class="inline-block-item">блок 3</div>
+</div>
+
+<h2>17. Выравнивание строчно-блочных элементов по правому краю</h2>
+
+<p>Див прижат к правому краю:</p>
+<div class="right-parent">
+	<div class="inline-block-item">блок</div>
+</div>
+
+<p>Отступ через padding родителя:</p>
+<div class="right-parent-padding">
+	<div class="inline-block-item">блок</div>
+</div>
+
+<p>Отступ через margin потомка:</p>
+<div class="right-parent">
+	<div class="inline-block-item with-margin">блок</div>
+</div>
+
+<p>Ссылка как строчно-блочный элемент:</p>
+<div class="right-parent">
+	<a class="link-block" href="#">блок</a>
+</div>
+
+<p>Текст внутри ссылки по центру:</p>
+<div class="right-parent">
+	<a class="link-block text-center" href="#">блок</a>
+</div>
+
+<h2>18. Флекс элементы</h2>
+<div class="flex">
+	<div class="flex-item">1</div>
+	<div class="flex-item">2</div>
+	<div class="flex-item">3</div>
+</div>
+
+<h2>19. Выравнивание флекс элементов по центру</h2>
+<div class="flex flex-center">
+	<div class="flex-item">1</div>
+	<div class="flex-item">2</div>
+	<div class="flex-item">3</div>
+</div>
+
+<h2>20. Выравнивание флекс элементов: space-between</h2>
+<div class="flex flex-between">
+	<div class="flex-item">1</div>
+	<div class="flex-item">2</div>
+	<div class="flex-item">3</div>
+</div>
+
+<h2>21. Выравнивание флекс элементов: space-around</h2>
+<div class="flex flex-around">
+	<div class="flex-item">1</div>
+	<div class="flex-item">2</div>
+	<div class="flex-item">3</div>
+</div>
+
+<h2>22. Выравнивание флекс элементов: space-evenly</h2>
+<div class="flex flex-evenly">
+	<div class="flex-item">1</div>
+	<div class="flex-item">2</div>
+	<div class="flex-item">3</div>
+</div>
+
+<h2>23. Ширина и высота родителя флекс элементов</h2>
+<div class="flex flex-size">
+	<div class="flex-size-item">1</div>
+	<div class="flex-size-item">2</div>
+</div>
+
+<h2>24. Отступы padding родителя флекс элементов</h2>
+<div class="flex flex-padding">
+	<div class="flex-item">1</div>
+	<div class="flex-item">2</div>
+</div>
+
+<h2>25. Отступы margin потомкам флекс элементов</h2>
+<div class="flex">
+	<div class="flex-item flex-item-margin">1</div>
+	<div class="flex-item flex-item-margin">2</div>
+</div>
+
+<h2>26. Строчно-блочный родитель флекс элементов</h2>
+<div class="inline-flex">
+	<div class="flex-item">1</div>
+	<div class="flex-item">2</div>
+</div>
+
+</body>
+</html>

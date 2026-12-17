@@ -1,0 +1,201 @@
+/* 1. Фон */
+.bg-color-1 {
+	width: 200px;
+	height: 200px;
+	background-color: #7e89eb; /* фон — сиреневый */
+}
+.bg-color-2 {
+	width: 300px;
+	height: 200px;
+	color: white; /* цвет текста */
+	background-color: #4dee99; /* цвет фона */
+	text-align: center;
+	font-size: 30px;
+}
+
+
+/* 2. Сплошная граница */
+.border-solid {
+	width: 300px;
+	height: 200px;
+	border-width: 5px; /* толщина */
+	border-style: solid; /* стиль: сплошная */
+	border-color: blue; /* цвет */
+}
+
+
+/* 3. Тире */
+.border-dashed {
+	width: 300px;
+	height: 200px;
+	border-width: 2px;
+	border-style: dashed; /* тире */
+	border-color: orange;
+}
+
+
+/* 4. Точечная граница */
+.border-dotted {
+	width: 300px;
+	height: 200px;
+	border-width: 5px;
+	border-style: dotted; /* точки */
+	border-color: red;
+}
+
+
+/* 5. Двойная граница */
+.border-double {
+	width: 300px;
+	height: 200px;
+	border-width: 10px;
+	border-style: double; /* двойная линия */
+	border-color: blue;
+}
+
+
+/* 6. Сокращение border */
+/* толщина стиль цвет */
+.border-short-1 {
+	width: 300px;
+	height: 200px;
+	border: 1px solid red;
+}
+.border-short-2 {
+	width: 300px;
+	height: 200px;
+	border: 2px dotted blue;
+}
+.border-short-3 {
+	width: 300px;
+	height: 200px;
+	border: 3px dashed green;
+}
+.border-short-4 {
+	width: 300px;
+	height: 200px;
+	border: 5px double orange;
+}
+
+
+/* 7. Отдельные стороны */
+.border-sides-1 {
+	width: 300px;
+	height: 200px;
+	border-top: 3px solid blue; /* верх */
+	border-bottom: 3px solid red; /* низ */
+	border-left: 3px solid orange; /* лево */
+	border-right: 3px solid green; /* право */
+}
+.border-sides-2 {
+	width: 300px;
+	height: 200px;
+	border-top: 1px solid blue;
+	border-bottom: 1px solid blue;
+	border-left: 3px solid red;
+	border-right: 3px dotted green;
+}
+
+
+/* 8. Скругление */
+.radius-border {
+	width: 200px;
+	height: 200px;
+	border: 1px solid green;
+	border-radius: 30px; /* радиус скругления углов */
+}
+
+
+/* 9. Скругление фона */
+.radius-bg {
+	width: 200px;
+	height: 200px;
+	background-color: #4dee99;
+	border-radius: 30px; /* скругление */
+}
+
+
+/* 10. Два значения */
+.radius-two {
+	width: 200px;
+	height: 200px;
+	border: 1px solid green;
+	border-radius: 30px 60px; /* по диагоналям */
+}
+
+
+/* 11. Три значения */
+.radius-three {
+	width: 200px;
+	height: 200px;
+	border: 1px solid green;
+	border-radius: 30px 60px 90px; /* три угла */
+}
+
+
+/* 12. Четыре значения */
+.radius-four {
+	width: 200px;
+	height: 200px;
+	border: 1px solid green;
+	border-radius: 10px 30px 60px 90px; /* по часовой */
+}
+
+
+/* 13. Создание круга */
+.circle {
+	width: 200px;
+	height: 200px; /* ширина = высота */
+	border: 1px solid green;
+	border-radius: 100px; /* круг */
+}
+
+
+/* 14. Круг в % */
+.circle-small {
+	width: 100px;
+	height: 100px;
+	border: 1px solid green;
+	border-radius: 50%; /* круг */
+}
+
+
+/* 15–20. Маркеры списков */
+.list-square {
+	list-style-type: square; /* 15. квадратики */
+}
+.list-circle {
+	list-style-type: circle; /* 16. пустые кружки */
+}
+.list-none {
+	list-style-type: none; /* 17. без маркеров */
+}
+.list-lower-alpha {
+	list-style-type: lower-alpha; /* 18. a b c */
+}
+.list-upper-alpha {
+	list-style-type: upper-alpha; /* 19. A B C */
+}
+.list-lower-greek {
+	list-style-type: lower-greek; /* 20. греческие */
+}
+
+
+/* 21. Фон-картинка */
+.bg {
+	height: 300px;
+	border: 1px solid #696989;
+	background-image: url("bg.png"); /* картинка */
+}
+
+
+/* 22. Повтор по X */
+.bg-x {
+	background-repeat: repeat-x; /* только по горизонтали */
+}
+
+
+/* 23. Повтор по Y */
+.bg-y {
+	background-repeat: repeat-y; /* только по вертикали */
+}

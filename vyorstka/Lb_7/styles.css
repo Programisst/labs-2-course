@@ -1,0 +1,79 @@
+
+.clearfix {
+	clear: both; /* отмена обтекания с обеих сторон (есть ещё left / right / none) */
+}
+
+
+/* 1. float */
+.text-600 {
+	width: 600px;
+	text-align: justify; /* выравнивание текста по ширине */
+}
+.img-left {
+	float: left; /* влево */
+	margin: 0 20px 10px 0; /* отступ справа и снизу, чтобы текст не прилипал */
+}
+.img-right {
+	float: right; /* вправо, начиная со строки, где стоит в HTML */
+	margin: 0 0 10px 20px; /* отступ слева и снизу */
+}
+
+
+/* 2. float блоков */
+/* общий для 2–4 */
+.parent {
+	padding: 20px;
+	border: 1px solid black; /* итоговая ширина = width + 2*20 + 2*1 (content-box) */
+}
+.text-600-center {
+	width: 600px;
+	margin: 0 auto; /* по центру страницы (работает только при заданной width) */
+	text-align: justify;
+}
+.box-right {
+	float: right; /* вправо, текст обтекает слева */
+	width: 100px;
+	height: 70px;
+	margin-top: 20px; /* не схлопывается с родителем, т.к. float */
+	margin-left: 20px;
+	margin-bottom: 10px;
+	border: 1px solid green;
+}
+
+
+/* 3. Несколько блоков */
+.text-800-center {
+	width: 800px;
+	margin: 0 auto;
+	text-align: justify;
+}
+.box-right-wide {
+	float: right; /* блок 1 — крайний справа, блок 2 — левее него (порядок обратный) */
+	width: 130px;
+	height: 70px;
+	margin-top: 20px;
+	margin-left: 20px;
+	margin-bottom: 10px;
+	text-align: center;
+	border: 1px solid green;
+}
+
+
+/* 4. Без текста */
+/* без .clearfix внутри родитель схлопнется: высота = только padding */
+.box-left-small {
+	float: left; /* влево: 1 2 3 4 5 */
+	width: 100px;
+	height: 50px;
+	margin: 0 10px; /* между соседями 20px — margin у float не схлопываются */
+	text-align: center;
+	border: 1px solid green;
+}
+.box-right-small {
+	float: right; /* вправо: визуально 5 4 3 2 1 */
+	width: 100px;
+	height: 50px;
+	margin: 0 10px;
+	text-align: center;
+	border: 1px solid green;
+}

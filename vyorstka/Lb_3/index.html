@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Практика: Селекторы CSS</title>
+	<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<h1>Практика по модулю "Селекторы CSS"</h1>
+
+<h2>1. Виды селекторов</h2>
+<h3>Селекторы по id, классу, тегу, потомкам, атрибутам и позиции</h3>
+<div class="demo">
+	<h3>Выбор элемента по уникальному id</h3>
+	<div id="elem1">
+		<h2>Заголовок внутри elem1 — выбран</h2>
+		<p>текст</p>
+	</div>
+	<div id="elem2">
+		<h2>Заголовок внутри elem2</h2>
+		<p>текст</p>
+	</div>
+</div>
+
+<div class="demo">
+	<h3>Классы элементов</h3>
+	<ul>
+		<li class="odd">нечётный пункт</li>
+		<li class="eve">чётный пункт</li>
+		<li class="odd">нечётный пункт</li>
+		<li class="eve">чётный пункт</li>
+	</ul>
+</div>
+
+<div class="demo">
+	<h3>Тег с заданным классом</h3>
+	<h2 class="header">Заголовок h2 с классом header — выбран</h2>
+	<h3 class="header">Заголовок h3 с тем же классом</h3>
+</div>
+
+<div class="demo">
+	<h3>Элемент с несколькими классами</h3>
+	<p class="eee">Только класс eee</p>
+	<p class="eee zzz">Классы eee и zzz</p>
+	<p class="eee zzz ccc">Все три класса — выбран</p>
+</div>
+
+<div class="demo" id="desc-demo">
+	<h3>Селектор потомков</h3>
+	<ul>
+		<li>текст <i>курсив внутри списка — выбран</i></li>
+		<li>текст <i>курсив внутри списка — выбран</i></li>
+	</ul>
+	<p>текст <i>курсив внутри абзаца</i></p>
+</div>
+
+<div class="demo">
+	<h3>Дочерний селектор</h3>
+	<ul id="child-demo">
+		<li>
+			<i>курсив</i>
+			<b>жирный — выбран</b>
+			<b><i>жирный курсив</i></b>
+		</li>
+	</ul>
+</div>
+
+<div class="demo">
+	<h3>Соседний селектор</h3>
+	<ul id="sibling-demo">
+		<li>1</li>
+		<li>2</li>
+		<li id="elem">3 — от него считаем</li>
+		<li>4 — выбран, он следующий</li>
+		<li>5</li>
+	</ul>
+</div>
+
+<div class="demo">
+	<h3>Родственный селектор</h3>
+	<ul id="general-demo">
+		<li>1</li>
+		<li id="elem2">2 — от него считаем</li>
+		<li>3 — выбран</li>
+		<li>4 — выбран</li>
+		<li>5 — выбран</li>
+	</ul>
+</div>
+
+<div class="demo">
+	<h3>Селектор отрицания</h3>
+	<ul id="negation-demo">
+		<li>1 — выбран</li>
+		<li class="elem">2 — не выбран</li>
+		<li>3 — выбран</li>
+		<li class="elem">4 — не выбран</li>
+	</ul>
+</div>
+
+<div class="demo" id="attr-demo">
+	<h3>Селекторы атрибутов</h3>
+	<p title="привет">Абзац с атрибутом title — выбран</p>
+	<p>Абзац без атрибута title</p>
+	<p><a href="http://example.com">Ссылка, начинающаяся на http://</a></p>
+	<p><a href="#page.html">Ссылка, заканчивающаяся на .html</a></p>
+</div>
+
+<div class="demo">
+	<h3>Выборка концевых элементов</h3>
+	<ul id="end-demo">
+		<li>1 — первый, выбран</li>
+		<li>2</li>
+		<li>3</li>
+		<li>4 — последний, выбран</li>
+	</ul>
+</div>
+
+<div class="demo">
+	<h3>Выборка по позиции: третий элемент</h3>
+	<ul id="position-demo">
+		<li>1</li>
+		<li>2</li>
+		<li>3 — выбран</li>
+		<li>4</li>
+	</ul>
+</div>
+
+<div class="demo">
+	<h3>Чётные и нечётные элементы</h3>
+	<ul id="odd-even-demo">
+		<li>1</li>
+		<li>2</li>
+		<li>3</li>
+		<li>4</li>
+		<li>5</li>
+		<li>6</li>
+	</ul>
+</div>
+
+<div class="demo">
+	<h3>Каждый третий элемент</h3>
+	<ul id="every-third-demo">
+		<li>1</li>
+		<li>2</li>
+		<li>3 — выбран</li>
+		<li>4</li>
+		<li>5</li>
+		<li>6 — выбран</li>
+		<li>7</li>
+		<li>8</li>
+		<li>9 — выбран</li>
+	</ul>
+</div>
+
+<div class="demo">
+	<h3>Выборка единственного потомка</h3>
+	<ul id="only-demo">
+		<li>единственный пункт — выбран</li>
+	</ul>
+	<ul id="only-demo">
+		<li>первый из двух</li>
+		<li>второй из двух</li>
+	</ul>
+</div>
+
+<div class="demo">
+	<h3>Выборка пустых элементов</h3>
+	<ul id="empty-demo">
+		<li>1</li>
+		<li></li>
+		<li>3</li>
+	</ul>
+</div>
+
+<h2>2. Разбор селекторов</h2>
+<h3>Что выбирает селектор: слитная и раздельная запись</h3>
+<p>
+	Для каждого селектора указано, что именно он выбирает, и приведён HTML код,
+	подходящий под этот селектор. Выбранные элементы окрашены в красный цвет.
+</p>
+
+<div class="demo" id="a1">
+	<h3>h2.zzz</h3>
+	<p class="answer">Выбирает заголовки h2, имеющие класс zzz.</p>
+	<h2 class="zzz">Заголовок h2 с классом zzz — выбран</h2>
+	<h2>Заголовок h2 без класса</h2>
+	<p class="zzz">Абзац с классом zzz</p>
+</div>
+
+<div class="demo" id="a2">
+	<h3>h2 .zzz</h3>
+	<p class="answer">Выбирает элементы с классом zzz, расположенные внутри заголовков h2.</p>
+	<h2>Заголовок, а внутри <span class="zzz">элемент с классом zzz — выбран</span></h2>
+	<p><span class="zzz">Такой же элемент, но внутри абзаца</span></p>
+</div>
+
+<div class="demo" id="a3">
+	<h3>.bbb.zzz</h3>
+	<p class="answer">Выбирает элементы, имеющие одновременно оба класса: bbb и zzz.</p>
+	<p class="bbb zzz">Абзац с двумя классами — выбран</p>
+	<p class="bbb">Абзац только с классом bbb</p>
+	<p class="zzz">Абзац только с классом zzz</p>
+</div>
+
+<div class="demo" id="a4">
+	<h3>.bbb .zzz</h3>
+	<p class="answer">Выбирает элементы с классом zzz внутри элемента с классом bbb.</p>
+	<div class="bbb">
+		<p class="zzz">Абзац с классом zzz внутри bbb — выбран</p>
+	</div>
+	<p class="zzz">Абзац с классом zzz снаружи</p>
+</div>
+
+<div class="demo" id="a5">
+	<h3>.bbb.zzz.xxx</h3>
+	<p class="answer">Выбирает элементы, имеющие одновременно все три класса.</p>
+	<p class="bbb zzz xxx">Абзац с тремя классами — выбран</p>
+	<p class="bbb zzz">Абзац только с двумя классами</p>
+</div>
+
+<div class="demo" id="a6">
+	<h3>.bbb .zzz.xxx</h3>
+	<p class="answer">Выбирает элементы с классами zzz и xxx внутри элемента с классом bbb.</p>
+	<div class="bbb">
+		<p class="zzz xxx">Абзац с двумя классами внутри bbb — выбран</p>
+		<p class="zzz">Абзац только с классом zzz</p>
+	</div>
+</div>
+
+<div class="demo" id="a7">
+	<h3>.bbb.zzz .xxx</h3>
+	<p class="answer">Выбирает элементы с классом xxx внутри элемента, имеющего сразу классы bbb и zzz.</p>
+	<div class="bbb zzz">
+		<p class="xxx">Абзац с классом xxx внутри — выбран</p>
+	</div>
+	<div class="bbb">
+		<p class="xxx">Такой же абзац, но родитель имеет только класс bbb</p>
+	</div>
+</div>
+
+<div class="demo" id="a8">
+	<h3>.bbb .zzz .xxx</h3>
+	<p class="answer">Выбирает элементы с классом xxx внутри zzz, который находится внутри bbb.</p>
+	<div class="bbb">
+		<div class="zzz">
+			<p class="xxx">Абзац в конце цепочки вложенности — выбран</p>
+		</div>
+	</div>
+</div>
+
+<div class="demo" id="a9">
+	<h3>#elem.bbb</h3>
+	<p class="answer">Выбирает элемент с id elem, который одновременно имеет класс bbb.</p>
+	<p id="elem" class="bbb">Абзац с id elem и классом bbb — выбран</p>
+	<p class="bbb">Абзац только с классом bbb</p>
+</div>
+
+<div class="demo" id="a10">
+	<h3>#elem .bbb</h3>
+	<p class="answer">Выбирает элементы с классом bbb внутри элемента с id elem.</p>
+	<div id="elem">
+		<p class="bbb">Абзац с классом bbb внутри elem — выбран</p>
+	</div>
+	<p class="bbb">Абзац с классом bbb снаружи</p>
+</div>
+
+<div class="demo" id="a11">
+	<h3>h2.bbb.zzz</h3>
+	<p class="answer">Выбирает заголовки h2, имеющие одновременно классы bbb и zzz.</p>
+	<h2 class="bbb zzz">Заголовок h2 с двумя классами — выбран</h2>
+	<p class="bbb zzz">Абзац с теми же классами</p>
+</div>
+
+<div class="demo" id="a12">
+	<h3>#elem.bbb.zzz</h3>
+	<p class="answer">Выбирает элемент с id elem, имеющий одновременно классы bbb и zzz.</p>
+	<p id="elem" class="bbb zzz">Абзац с id elem и двумя классами — выбран</p>
+</div>
+
+<div class="demo" id="a13">
+	<h3>h2#elem.bbb</h3>
+	<p class="answer">Выбирает заголовок h2 с id elem, имеющий класс bbb.</p>
+	<h2 id="elem" class="bbb">Заголовок h2 с id elem и классом bbb — выбран</h2>
+	<p id="elem2" class="bbb">Абзац с классом bbb</p>
+</div>
+
+<h2>3. Комбинации селекторов</h2>
+<h3>Практика на комбинации селекторов — 17 заданий</h3>
+<p>
+	В каждом задании знаком +++ помечены элементы, которые должен выбрать селектор.
+	Выбранные элементы окрашены в красный цвет.
+</p>
+
+<div class="demo" id="t1">
+	<h3>1. Селектор: div p</h3>
+	<div><p>+++</p><p>+++</p></div>
+	<div><p>+++</p></div>
+	<p>---</p>
+</div>
+
+<div class="demo" id="t2">
+	<h3>2. Селектор: div h2</h3>
+	<div><h2>+++</h2><p>---</p></div>
+	<div><h2>+++</h2><p>---</p></div>
+	<h2>---</h2>
+</div>
+
+<div class="demo" id="t3">
+	<h3>3. Селектор: #block p</h3>
+	<div id="block"><h2>---</h2><p>+++</p><p>+++</p></div>
+	<div><h2>---</h2><p>---</p></div>
+</div>
+
+<div class="demo" id="t4">
+	<h3>4. Селектор: #block h2</h3>
+	<div id="block"><h2>+++</h2><p>---</p><h2>+++</h2></div>
+	<div><h2>---</h2><p>---</p></div>
+</div>
+
+<div class="demo" id="t5">
+	<h3>5. Селектор: .bbb</h3>
+	<div id="block"><h2 class="bbb">+++</h2><p class="bbb">+++</p><p>---</p></div>
+	<h2 class="bbb">+++</h2>
+	<p>---</p>
+</div>
+
+<div class="demo" id="t6">
+	<h3>6. Селектор: #block .bbb</h3>
+	<div id="block"><h2 class="bbb">+++</h2><p class="bbb">+++</p><p>---</p></div>
+	<h2 class="bbb">---</h2>
+</div>
+
+<div class="demo" id="t7">
+	<h3>7. Селектор: p.bbb</h3>
+	<div id="block"><h2 class="bbb">---</h2><p class="bbb">+++</p><p>---</p></div>
+	<p class="bbb">+++</p>
+</div>
+
+<div class="demo" id="t8">
+	<h3>8. Селектор: h2.bbb</h3>
+	<div id="block"><h2 class="bbb">+++</h2><p class="bbb">---</p><h2 class="bbb">+++</h2></div>
+	<p class="bbb">---</p>
+</div>
+
+<div class="demo" id="t9">
+	<h3>9. Селектор: #block p.bbb</h3>
+	<div id="block"><h2 class="bbb">---</h2><p class="bbb">+++</p><p>---</p></div>
+	<p class="bbb">---</p>
+</div>
+
+<div class="demo" id="t10">
+	<h3>10. Селектор: .bbb, .xxx</h3>
+	<h2 class="bbb">+++</h2>
+	<p class="bbb">+++</p>
+	<h2 class="xxx">+++</h2>
+	<p class="xxx">+++</p>
+	<p>---</p>
+</div>
+
+<div class="demo" id="t11">
+	<h3>11. Селектор: p.bbb, h2.xxx</h3>
+	<h2 class="bbb">---</h2>
+	<p class="bbb">+++</p>
+	<h2 class="xxx">+++</h2>
+	<p class="xxx">---</p>
+</div>
+
+<div class="demo" id="t12">
+	<h3>12. Селектор: #block p.bbb, #block p.xxx</h3>
+	<div id="block"><p class="bbb">+++</p><p class="xxx">+++</p><h2 class="bbb">---</h2></div>
+	<p class="bbb">---</p>
+</div>
+
+<div class="demo" id="t13">
+	<h3>13. Селектор: .fff</h3>
+	<div class="fff">+++</div>
+	<h2 class="fff">+++</h2>
+	<p class="fff">+++</p>
+	<h2 class="bbb">---</h2>
+</div>
+
+<div class="demo" id="t14">
+	<h3>14. Селектор: .fff p</h3>
+	<div class="fff"><h2>---</h2><p>+++</p><p>+++</p></div>
+	<h2 class="fff">---</h2>
+	<p>---</p>
+</div>
+
+<div class="demo" id="t15">
+	<h3>15. Селектор: p.fff</h3>
+	<div id="block"><h2>---</h2><p>---</p><p class="fff">+++</p></div>
+	<h2 class="fff">---</h2>
+</div>
+
+<div class="demo" id="t16">
+	<h3>16. Селектор: .fff .bbb</h3>
+	<div class="fff"><h2 class="bbb">+++</h2><p>---</p><p class="bbb">+++</p></div>
+	<h2 class="bbb">---</h2>
+</div>
+
+<div class="demo" id="t17">
+	<h3>17. Селектор: .fff h2.bbb</h3>
+	<div class="fff"><h2 class="bbb">+++</h2><p>---</p><h2 class="bbb">+++</h2></div>
+	<h2 class="bbb">---</h2>
+	<p class="bbb">---</p>
+</div>
+
+<h2>4. Группировка селекторов</h2>
+<h3>Упрощение кода через группировку</h3>
+<p>
+	В каждом задании код упрощён с помощью группировки: общие свойства вынесены
+	в один селектор через запятую, а различающиеся оставлены отдельно.
+</p>
+
+<div class="demo" id="g1">
+	<h3>1. Три заголовка с одинаковым свойством</h3>
+	<p class="answer">Было три отдельных правила — стало одно: h1, h2, h3 { text-align: center; }</p>
+	<h1>Заголовок h1</h1>
+	<h2>Заголовок h2</h2>
+	<h3>Заголовок h3</h3>
+</div>
+
+<div class="demo" id="g2">
+	<h3>2. Общее свойство и различия</h3>
+	<p class="answer">Общее свойство text-align вынесено в группу, а цвет и размер заданы отдельно.</p>
+	<h1>Заголовок h1</h1>
+	<h2>Заголовок h2</h2>
+	<h3>Заголовок h3</h3>
+</div>
+
+<div class="demo" id="g3">
+	<h3>3. Два общих свойства</h3>
+	<p class="answer">В группу вынесены сразу text-align и color, отдельно остался только размер h3.</p>
+	<h1>Заголовок h1</h1>
+	<h2>Заголовок h2</h2>
+	<h3>Заголовок h3</h3>
+</div>
+
+<div class="demo" id="g4">
+	<h3>4. Группировка классов</h3>
+	<p class="answer">Общие line-height и font-family вынесены, различается только размер шрифта.</p>
+	<p class="eee">Абзац с классом eee — размер 20 пикселей</p>
+	<p class="zzz">Абзац с классом zzz — размер 30 пикселей</p>
+</div>
+
+<div class="demo" id="g5">
+	<h3>5. Группировка трёх классов</h3>
+	<p class="answer">Общие свойства вынесены в группу из трёх классов.</p>
+	<p class="eee">Абзац с классом eee</p>
+	<p class="zzz">Абзац с классом zzz</p>
+	<p class="ggg">Абзац с классом ggg</p>
+</div>
+
+<div class="demo" id="g6">
+	<h3>6. Группировка сложных селекторов</h3>
+	<p class="answer">Селекторы #block h1 и #block h2 объединены через запятую.</p>
+	<div id="block">
+		<h1>Заголовок h1 внутри block</h1>
+		<h2>Заголовок h2 внутри block</h2>
+	</div>
+</div>
+
+<div class="demo" id="g7">
+	<h3>7. Сложные селекторы с разными размерами</h3>
+	<p class="answer">Общий text-align вынесен, размеры шрифта заданы отдельно каждому заголовку.</p>
+	<div id="block">
+		<h1>Заголовок h1 внутри block</h1>
+		<h2>Заголовок h2 внутри block</h2>
+	</div>
+</div>
+
+<div class="demo" id="g8">
+	<h3>8. Группировка разнородных селекторов</h3>
+	<p class="answer">Через запятую можно объединять любые селекторы, даже совершенно разные по структуре.</p>
+	<div class="xxx">
+		<p class="kkk">Элемент с классом kkk внутри xxx</p>
+	</div>
+	<div class="eee">
+		<h2 class="zzz">Заголовок h2 с классом zzz внутри eee</h2>
+	</div>
+	<div id="eee">
+		<h2>Заголовок h2 внутри элемента с id eee</h2>
+	</div>
+</div>
+
+<h2>5. Наследование и приоритет</h2>
+<h3>Наследование свойств, приоритет и конфликт правил</h3>
+<div class="demo" id="i1">
+	<h3>Наследование: только правило для p</h3>
+	<p class="answer">Текст в теге b будет голубым — он наследует цвет от родителя.</p>
+	<p>Обычный текст и <b>жирный текст</b> внутри абзаца.</p>
+</div>
+
+<div class="demo" id="i2">
+	<h3>Наследование: правила для p и для b</h3>
+	<p class="answer">Текст в теге b будет красным — собственное правило перекрывает наследование.</p>
+	<p>Обычный текст и <b>жирный текст</b> внутри абзаца.</p>
+</div>
+
+<div class="demo" id="i3">
+	<h3>Наследование: те же правила в обратном порядке</h3>
+	<p class="answer">Текст в теге b останется красным — порядок правил здесь не важен, у b есть своё правило.</p>
+	<p>Обычный текст и <b>жирный текст</b> внутри абзаца.</p>
+</div>
+
+<div class="demo" id="i4">
+	<h3>Наследование в списке: правило для ul</h3>
+	<p class="answer">Текст в тегах li будет голубым — цвет наследуется от ul.</p>
+	<ul>
+		<li>пункт списка</li>
+		<li>пункт списка</li>
+	</ul>
+</div>
+
+<div class="demo" id="i5">
+	<h3>Наследование в списке: правила для ul и li</h3>
+	<p class="answer">Текст в тегах li будет красным — собственное правило сильнее наследования.</p>
+	<ul>
+		<li>пункт списка</li>
+		<li>пункт списка</li>
+	</ul>
+</div>
+
+<div class="demo" id="i6">
+	<h3>Наследование через цепочку тегов</h3>
+	<p class="answer">Текст в теге i будет голубым — цвет наследуется по цепочке ul → li → i.</p>
+	<ul>
+		<li>текст <i>курсив</i> текст</li>
+		<li>текст <i>курсив</i> текст</li>
+	</ul>
+</div>
+
+<div class="demo" id="i7">
+	<h3>Размер шрифта задан тегу i</h3>
+	<p class="answer">Текст в теге i будет размером 25 пикселей — правило задано ему напрямую.</p>
+	<ul>
+		<li>текст <i>курсив</i> текст</li>
+		<li>текст <i>курсив</i> текст</li>
+	</ul>
+</div>
+
+<div class="demo" id="i8">
+	<h3>Приоритет одинаковых селекторов</h3>
+	<p class="answer">Заголовок будет размером 30 пикселей — при равных селекторах применяется правило, записанное ниже.</p>
+	<h2>Заголовок h2</h2>
+</div>
+
+<div class="demo" id="i9">
+	<h3>Конфликт свойств</h3>
+	<p class="answer">Заголовок будет размером 40 пикселей и зелёного цвета: конфликтует только font-size, а color применяется из первого правила.</p>
+	<h2>Заголовок h2</h2>
+</div>
+
+<h2>6. Теги div и span, связи тегов, ссылки</h2>
+<h3>Группировка тегов, родственные связи, состояния ссылок</h3>
+<div class="demo" id="d1">
+	<h3>Тег div для группировки тегов</h3>
+	<p class="answer">Каждая группа заголовка и абзацев обёрнута в div, поэтому рамка применяется ко всей группе целиком.</p>
+	<div>
+		<h2>Заголовок</h2>
+		<p>текст</p>
+		<p>текст</p>
+	</div>
+	<div>
+		<h2>Заголовок</h2>
+		<p>текст</p>
+		<p>текст</p>
+		<p>текст</p>
+	</div>
+</div>
+
+<div class="demo" id="d2">
+	<h3>Тег div: чередование фона</h3>
+	<p class="answer">Псевдокласс nth-child позволяет задать разный фон чётным и нечётным блокам.</p>
+	<div>
+		<h2>Заголовок</h2>
+		<p>текст</p>
+	</div>
+	<div>
+		<h2>Заголовок</h2>
+		<p>текст</p>
+	</div>
+	<div>
+		<h2>Заголовок</h2>
+		<p>текст</p>
+	</div>
+</div>
+
+<div class="demo" id="s1">
+	<h3>Тег span для кусочков текста</h3>
+	<p class="answer">Элементы с классом xxx имеют размер 30 пикселей, остальной текст абзаца не меняется.</p>
+	<p>Обычный текст <span class="xxx">выделенный кусочек</span> и снова обычный.</p>
+	<p><span class="xxx">Выделенное начало</span> и обычное продолжение абзаца.</p>
+</div>
+
+<div class="demo" id="u1">
+	<h3>Универсальный селектор: main * p</h3>
+	<p class="answer">Выбирает абзацы, находящиеся внутри любого родителя внутри тега main. Абзацы, лежащие в main напрямую, не выбираются.</p>
+	<main>
+		<p>--- абзац прямо в main</p>
+		<div>
+			<p>+++ абзац внутри div</p>
+		</div>
+		<section>
+			<p>+++ абзац внутри section</p>
+		</section>
+	</main>
+</div>
+
+<div class="demo" id="id1">
+	<h3>Селектор: #elem h2</h3>
+	<p class="answer">Выбирает заголовки h2 внутри элемента с id elem.</p>
+	<div id="elem">
+		<h2>+++ заголовок внутри elem</h2>
+		<p>---</p>
+		<h2>+++ заголовок внутри elem</h2>
+	</div>
+	<h2>--- заголовок снаружи</h2>
+</div>
+
+<div class="demo" id="id2">
+	<h3>Селектор: #elem .text</h3>
+	<p class="answer">Выбирает любые элементы с классом text внутри elem — и абзацы, и пункты списка.</p>
+	<div id="elem">
+		<p class="text">+++ абзац с классом text</p>
+		<ul>
+			<li class="text">+++ пункт с классом text</li>
+		</ul>
+	</div>
+	<p class="text">--- абзац снаружи</p>
+</div>
+
+<div class="demo" id="id3">
+	<h3>Селектор: #elem p.text</h3>
+	<p class="answer">Выбирает только абзацы с классом text, пункты списка не затрагиваются.</p>
+	<div id="elem">
+		<p class="text">+++ абзац с классом text</p>
+		<ul>
+			<li class="text">--- пункт с классом text</li>
+		</ul>
+	</div>
+</div>
+
+<div class="demo" id="id4">
+	<h3>Селектор: #elem li.text</h3>
+	<p class="answer">Выбирает только пункты списка с классом text.</p>
+	<div id="elem">
+		<p class="text">--- абзац с классом text</p>
+		<ul>
+			<li class="text">+++ пункт с классом text</li>
+			<li class="text">+++ пункт с классом text</li>
+		</ul>
+	</div>
+</div>
+
+<div class="demo">
+	<h3>Элемент с несколькими классами</h3>
+	<p class="answer">Классы можно комбинировать: цвет задаётся одним классом, размер — другим.</p>
+	<p class="success large">Зелёный текст размером 30 пикселей</p>
+	<p class="success small">Зелёный текст размером 20 пикселей</p>
+	<p class="error large">Красный текст размером 30 пикселей</p>
+	<p class="error small">Красный текст размером 20 пикселей</p>
+</div>
+
+<div class="demo">
+	<h3>Родственные связи тегов</h3>
+	<p class="answer">
+		В списке ниже тег ul — родитель для всех li, а каждый li — родитель для своей ссылки.
+		Для тега b непосредственный родитель — ссылка, а более дальние родители — li и ul.
+	</p>
+	<ul>
+		<li>текст <a href="#">ссылка</a></li>
+		<li>текст <a href="#"><b>жирная ссылка</b></a></li>
+	</ul>
+	<p class="answer">
+		У абзаца ниже потомки — теги i, b и a вместе со вложенным курсивом.
+		Непосредственные потомки — только i и a, потому что b лежит внутри i.
+	</p>
+	<p>Абзац с текстом <i><b>жирный курсив</b></i> и <a href="#">ссылка <i>курсив</i></a>.</p>
+</div>
+
+<div class="demo" id="l1">
+	<h3>Состояния ссылок: обычное использование</h3>
+	<p class="answer">Все ссылки голубые и без подчёркивания, при наведении становятся красными и подчёркнутыми.</p>
+	<p>
+		<a href="#">Первая ссылка</a>
+		<a href="#">Вторая ссылка</a>
+	</p>
+</div>
+
+<div class="demo" id="l2">
+	<h3>Состояния ссылок: правильная последовательность</h3>
+	<p class="answer">
+		Порядок правил важен: сначала :link, затем :visited, потом :hover и в конце :active.
+		При другом порядке следующее правило перекроет предыдущее и состояние работать не будет.
+	</p>
+	<p>
+		<a href="#">Первая ссылка</a>
+		<a href="#">Вторая ссылка</a>
+	</p>
+</div>
+
+</body>
+</html>

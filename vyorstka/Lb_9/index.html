@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Практика: Гриды</title>
+	<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<h1>Практика по модулю "Гриды"</h1>
+
+<h2>1. Столбцы грида</h2>
+<h3>1.1. Грид-контейнер с девятью элементами</h3>
+<div class="columns-1">
+	<div class="parent">
+		<div>1</div>
+		<div>2</div>
+		<div>3</div>
+		<div>4</div>
+		<div>5</div>
+		<div>6</div>
+		<div>7</div>
+		<div>8</div>
+		<div>9</div>
+	</div>
+</div>
+
+<h3>1.2. Два столбца шириной 200px</h3>
+<div class="columns-2">
+	<div class="parent">
+		<div>1</div>
+		<div>2</div>
+		<div>3</div>
+		<div>4</div>
+		<div>5</div>
+		<div>6</div>
+		<div>7</div>
+		<div>8</div>
+		<div>9</div>
+	</div>
+</div>
+
+<h2>2. Единицы fr</h2>
+<h3>2.1. Два столбца одинаковой ширины</h3>
+<div class="fr-equal-2">
+	<div class="parent">
+		<div>1</div>
+		<div>2</div>
+		<div>3</div>
+		<div>4</div>
+		<div>5</div>
+		<div>6</div>
+		<div>7</div>
+		<div>8</div>
+		<div>9</div>
+	</div>
+</div>
+
+<h3>2.2. Три столбца одинаковой ширины</h3>
+<div class="fr-equal-3">
+	<div class="parent">
+		<div>1</div>
+		<div>2</div>
+		<div>3</div>
+		<div>4</div>
+		<div>5</div>
+		<div>6</div>
+		<div>7</div>
+		<div>8</div>
+		<div>9</div>
+	</div>
+</div>
+
+<h2>3. Дробные значения fr</h2>
+<h3>3.1. Третий столбец в 1.5 раза больше</h3>
+<div class="fr-fractional-1">
+	<div class="parent">
+		<div>1</div>
+		<div>2</div>
+		<div>3</div>
+		<div>4</div>
+		<div>5</div>
+		<div>6</div>
+		<div>7</div>
+		<div>8</div>
+		<div>9</div>
+	</div>
+</div>
+
+<h3>3.2. Второй в 1.5, третий в 2.5 раза больше</h3>
+<div class="fr-fractional-2">
+	<div class="parent">
+		<div>1</div>
+		<div>2</div>
+		<div>3</div>
+		<div>4</div>
+		<div>5</div>
+		<div>6</div>
+		<div>7</div>
+		<div>8</div>
+		<div>9</div>
+	</div>
+</div>
+
+<h2>4. Сочетание px и fr</h2>
+<h3>4.1. Первый столбец 100px, остальные поровну</h3>
+<div class="px-fr-1">
+	<div class="parent">
+		<div>1</div>
+		<div>2</div>
+		<div>3</div>
+		<div>4</div>
+		<div>5</div>
+		<div>6</div>
+		<div>7</div>
+		<div>8</div>
+		<div>9</div>
+	</div>
+</div>
+
+<h3>4.2. Крайние столбцы по 100px</h3>
+<div class="px-fr-2">
+	<div class="parent">
+		<div>1</div>
+		<div>2</div>
+		<div>3</div>
+		<div>4</div>
+		<div>5</div>
+		<div>6</div>
+		<div>7</div>
+		<div>8</div>
+		<div>9</div>
+	</div>
+</div>
+
+<h2>5. Сочетание процентов и fr</h2>
+<h3>5.1. Первый столбец 20%, остальные поровну</h3>
+<div class="percents-fr-1">
+	<div class="parent">
+		<div>1</div>
+		<div>2</div>
+		<div>3</div>
+		<div>4</div>
+		<div>5</div>
+		<div>6</div>
+		<div>7</div>
+		<div>8</div>
+		<div>9</div>
+	</div>
+</div>
+
+<h3>5.2. Столбцы 100px, 20% и остальные поровну</h3>
+<div class="percents-fr-2">
+	<div class="parent">
+		<div>1</div>
+		<div>2</div>
+		<div>3</div>
+		<div>4</div>
+		<div>5</div>
+		<div>6</div>
+		<div>7</div>
+		<div>8</div>
+		<div>9</div>
+	</div>
+</div>
+
+<h2>6. Расстояние между столбцами и рядами</h2>
+<h3>6.1. Расстояние между столбцами 20%</h3>
+<div class="columns-gap">
+	<div class="parent">
+		<div>1</div>
+		<div>2</div>
+		<div>3</div>
+		<div>4</div>
+		<div>5</div>
+		<div>6</div>
+		<div>7</div>
+		<div>8</div>
+		<div>9</div>
+	</div>
+</div>
+
+<h3>6.2. Расстояние 10px</h3>
+<div class="rows-columns-gap-1">
+	<div class="parent">
+		<div>1</div>
+		<div>2</div>
+		<div>3</div>
+		<div>4</div>
+		<div>5</div>
+		<div>6</div>
+		<div>7</div>
+		<div>8</div>
+		<div>9</div>
+	</div>
+</div>
+
+<h3>6.3. Расстояние 10px и 5%</h3>
+<div class="rows-columns-gap-2">
+	<div class="parent">
+		<div>1</div>
+		<div>2</div>
+		<div>3</div>
+		<div>4</div>
+		<div>5</div>
+		<div>6</div>
+		<div>7</div>
+		<div>8</div>
+		<div>9</div>
+	</div>
+</div>
+
+<h2>7. Функция repeat</h2>
+<h3>7.1. Четыре столбца одинакового размера</h3>
+<div class="repeat-1">
+	<div class="parent">
+		<div>1</div>
+		<div>2</div>
+		<div>3</div>
+		<div>4</div>
+		<div>5</div>
+		<div>6</div>
+		<div>7</div>
+		<div>8</div>
+	</div>
+</div>
+
+<h3>7.2. Четыре столбца 100px и три по 2fr</h3>
+<div class="repeat-2">
+	<div class="parent">
+		<div>1</div>
+		<div>2</div>
+		<div>3</div>
+		<div>4</div>
+		<div>5</div>
+		<div>6</div>
+		<div>7</div>
+	</div>
+</div>
+
+<h2>8. Функция minmax</h2>
+<h3>8.1. Работа функции minmax</h3>
+<div class="minmax">
+	<div class="parent">
+		<div>1</div>
+		<div>2</div>
+		<div>3</div>
+		<div>4</div>
+		<div>5</div>
+		<div>6</div>
+		<div>7</div>
+		<div>8</div>
+		<div>9</div>
+	</div>
+</div>
+
+<h2>9. Свойство-сокращение grid-template</h2>
+<h3>9.1. Образец 1</h3>
+<div class="shorthand-1">
+	<div class="parent">
+		<div>1</div>
+		<div>2</div>
+		<div>3</div>
+		<div>4</div>
+		<div>5</div>
+		<div>6</div>
+		<div>7</div>
+		<div>8</div>
+	</div>
+</div>
+
+<h3>9.2. Образец 2</h3>
+<div class="shorthand-2">
+	<div class="parent">
+		<div>1</div>
+		<div>2</div>
+		<div>3</div>
+		<div>4</div>
+		<div>5</div>
+		<div>6</div>
+		<div>7</div>
+		<div>8</div>
+	</div>
+</div>
+
+<h2>10. Значения auto-fill и auto-fit</h2>
+<h3>10.1. auto-fill: ширина столбца 200px</h3>
+<div class="auto-fill">
+	<div class="parent">
+		<div>1</div>
+		<div>2</div>
+		<div>3</div>
+		<div>4</div>
+		<div>5</div>
+		<div>6</div>
+		<div>7</div>
+		<div>8</div>
+		<div>9</div>
+	</div>
+</div>
+
+<h3>10.2. auto-fit: все элементы в один ряд</h3>
+<div class="auto-fit-1">
+	<div class="parent">
+		<div>1</div>
+		<div>2</div>
+		<div>3</div>
+		<div>4</div>
+		<div>5</div>
+		<div>6</div>
+		<div>7</div>
+		<div>8</div>
+		<div>9</div>
+	</div>
+</div>
+
+<h3>10.3. auto-fit: элементы в два ряда</h3>
+<div class="auto-fit-2">
+	<div class="parent">
+		<div>1</div>
+		<div>2</div>
+		<div>3</div>
+		<div>4</div>
+		<div>5</div>
+		<div>6</div>
+		<div>7</div>
+		<div>8</div>
+		<div>9</div>
+	</div>
+</div>
+
+<h2>11. Объединение столбцов</h2>
+<h3>11.1. Образец 1</h3>
+<div class="columns-combining-1">
+	<div class="parent">
+		<div class="elem1">1</div>
+		<div class="elem2">2</div>
+		<div class="elem3">3</div>
+		<div class="elem4">4</div>
+	</div>
+</div>
+
+<h3>11.2. Образец 2</h3>
+<div class="columns-combining-2">
+	<div class="parent">
+		<div class="elem1">1</div>
+		<div class="elem2">2</div>
+		<div class="elem3">3</div>
+		<div class="elem4">4</div>
+		<div class="elem5">5</div>
+	</div>
+</div>
+
+<h3>11.3. Образец 3</h3>
+<div class="columns-combining-3">
+	<div class="parent">
+		<div class="elem1">1</div>
+		<div class="elem2">2</div>
+		<div class="elem3">3</div>
+		<div class="elem4">4</div>
+		<div class="elem5">5</div>
+		<div class="elem6">6</div>
+		<div class="elem7">7</div>
+	</div>
+</div>
+
+<h2>12. Наложение столбцов</h2>
+<h3>12.1. Образец 1</h3>
+<div class="columns-overlap-1">
+	<div class="parent">
+		<div class="elem1">1</div>
+		<div class="elem2">2</div>
+		<div class="elem3">3</div>
+	</div>
+</div>
+
+<h3>12.2. Образец 2</h3>
+<div class="columns-overlap-2">
+	<div class="parent">
+		<div class="elem1">1</div>
+		<div class="elem2">2</div>
+		<div class="elem3">3</div>
+		<div class="elem4">4</div>
+		<div class="elem5">5</div>
+	</div>
+</div>
+
+<h3>12.3. Образец 3</h3>
+<div class="columns-overlap-3">
+	<div class="parent">
+		<div class="elem1">1</div>
+		<div class="elem2">2</div>
+		<div class="elem3">3</div>
+		<div class="elem4">4</div>
+		<div class="elem5">5</div>
+	</div>
+</div>
+
+<h2>13. Объединение рядов</h2>
+<h3>13.1. Образец 1</h3>
+<div class="rows-combining-1">
+	<div class="parent">
+		<div class="elem1">1</div>
+		<div class="elem2">2</div>
+		<div class="elem3">3</div>
+		<div class="elem4">4</div>
+		<div class="elem5">5</div>
+	</div>
+</div>
+
+<h3>13.2. Образец 2</h3>
+<div class="rows-combining-2">
+	<div class="parent">
+		<div class="elem1">1</div>
+		<div class="elem2">2</div>
+		<div class="elem3">3</div>
+		<div class="elem4">4</div>
+		<div class="elem5">5</div>
+	</div>
+</div>
+
+<h3>13.3. Образец 3</h3>
+<div class="rows-combining-3">
+	<div class="parent">
+		<div class="elem1">1</div>
+		<div class="elem2">2</div>
+		<div class="elem3">3</div>
+		<div class="elem4">4</div>
+		<div class="elem5">5</div>
+	</div>
+</div>
+
+<h2>14. Объединение рядов и столбцов</h2>
+<h3>14.1. Образец 1</h3>
+<div class="rows-columns-1">
+	<div class="parent">
+		<div class="elem1">1</div>
+		<div class="elem2">2</div>
+		<div class="elem3">3</div>
+		<div class="elem4">4</div>
+		<div class="elem5">5</div>
+		<div class="elem6">6</div>
+	</div>
+</div>
+
+<h3>14.2. Образец 2</h3>
+<div class="rows-columns-2">
+	<div class="parent">
+		<div class="elem1">1</div>
+		<div class="elem2">2</div>
+		<div class="elem3">3</div>
+		<div class="elem4">4</div>
+		<div class="elem5">5</div>
+		<div class="elem6">6</div>
+	</div>
+</div>
+
+</body>
+</html>

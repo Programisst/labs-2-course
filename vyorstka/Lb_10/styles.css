@@ -1,0 +1,206 @@
+/* 1. Схемы макетов */
+
+/* 1.1. Одноколоночный макет */
+.one-column .wrapper {
+	width: 800px;
+	margin: 0 auto; /* по центру */
+}
+.one-column header, .one-column .content, .one-column footer {
+	padding: 20px;
+	margin-bottom: 10px;
+	border: 1px solid #696989; /* серо-фиолетовая рамка */
+}
+.one-column header {
+	background-color: #F8AA03; /* оранжевая шапка */
+}
+.one-column footer {
+	background-color: #EBEBEB; /* светло-серый подвал */
+}
+
+/* 1.2. Двухколоночный макет */
+.two-columns .wrapper {
+	width: 800px;
+	margin: 0 auto;
+}
+.two-columns .container {
+	display: flex; /* в ряд */
+}
+.two-columns header, .two-columns footer {
+	padding: 20px;
+	margin-bottom: 10px;
+	border: 1px solid #696989;
+}
+.two-columns .sidebar {
+	width: 200px; /* ширина колонки */
+	padding: 20px;
+	margin-right: 10px;
+	border: 1px solid #696989;
+}
+.two-columns .content {
+	flex-grow: 1; /* занимает остаток */
+	padding: 20px;
+	border: 1px solid #696989;
+}
+.two-columns footer {
+	margin-top: 10px;
+}
+
+/* 1.3. Трёхколоночный макет */
+.three-columns .wrapper {
+	width: 900px;
+	margin: 0 auto;
+}
+.three-columns .container {
+	display: flex;
+}
+.three-columns header, .three-columns footer {
+	padding: 20px;
+	margin-bottom: 10px;
+	border: 1px solid #696989;
+}
+.three-columns .left, .three-columns .right {
+	width: 180px; /* боковые колонки одинаковые */
+	padding: 20px;
+	border: 1px solid #696989;
+}
+.three-columns .left {
+	margin-right: 10px;
+}
+.three-columns .right {
+	margin-left: 10px;
+}
+.three-columns .content {
+	flex-grow: 1; /* середина растягивается */
+	padding: 20px;
+	border: 1px solid #696989;
+}
+.three-columns footer {
+	margin-top: 10px;
+}
+
+/* 1.4. Несколько врапперов */
+.multi-wrappers .wrapper {
+	width: 800px;
+	margin: 0 auto;
+	padding: 20px;
+}
+.multi-wrappers header {
+	background-color: #F8AA03; /* оранжевый */
+}
+.multi-wrappers .middle {
+	background-color: #ffffff; /* белый */
+}
+.multi-wrappers footer {
+	background-color: #EBEBEB; /* светло-серый */
+}
+
+
+/* 2. Теги макета */
+
+/* 2.1. Теги макета */
+.semantic-tags .wrapper {
+	width: 800px;
+	margin: 0 auto;
+}
+.semantic-tags header, .semantic-tags footer, .semantic-tags aside, .semantic-tags main {
+	padding: 20px;
+	margin-bottom: 10px;
+	border: 1px solid #696989;
+}
+.semantic-tags .container {
+	display: flex; /* в ряд */
+}
+.semantic-tags aside {
+	width: 200px;
+	margin-right: 10px;
+}
+.semantic-tags main {
+	flex-grow: 1;
+}
+
+/* 2.2. Тег section */
+.section-tags .wrapper {
+	width: 800px;
+	margin: 0 auto;
+}
+.section-tags header, .section-tags footer {
+	padding: 20px;
+	margin-bottom: 10px;
+	border: 1px solid #696989;
+}
+.section-tags .container {
+	display: flex;
+}
+.section-tags aside {
+	width: 200px;
+	margin-right: 10px;
+	padding: 20px;
+	border: 1px solid #696989;
+}
+.section-tags main {
+	flex-grow: 1;
+	padding: 20px;
+	border: 1px solid #696989;
+}
+.section-tags section {
+	margin-bottom: 10px;
+	padding: 10px;
+	border: 1px solid #696989;
+}
+
+
+/* 3. Создание меню */
+
+/* 3.1. Горизонтальное меню */
+.menu-1 .menu {
+	display: flex; /* ссылки в ряд */
+}
+.menu-1 .menu a {
+	box-sizing: border-box;
+	margin-right: 10px;
+	padding: 10px 25px; /* размер кнопки */
+	font: 16px Arial;
+	text-decoration: none; /* без подчёркивания */
+	color: white; /* белый текст */
+	border: 1px solid #16A177;
+	background-color: #16A177; /* зелёный фон */
+}
+.menu-1 .menu a:hover, .menu-1 .menu a.active {
+	color: #16A177; /* наведение */
+	background-color: white;
+}
+
+/* 3.2. Вертикальное меню */
+.menu-2 .menu {
+	display: flex;
+	flex-direction: column; /* ссылки в столбик */
+	width: 300px;
+}
+.menu-2 .menu a {
+	margin-bottom: 10px;
+	padding: 15px 25px;
+	font: 16px Arial;
+	text-decoration: none;
+	color: white;
+	border: 1px solid #16A177;
+	background-color: #16A177;
+}
+.menu-2 .menu a:hover, .menu-2 .menu a.active {
+	color: #16A177;
+	background-color: white;
+}
+
+/* 3.3. Меню с подложкой */
+.menu-3 .menu {
+	display: flex;
+	background-color: #16A177; /* зелёная подложка */
+}
+.menu-3 .menu a {
+	padding: 15px 40px;
+	font: 16px Arial;
+	text-decoration: none;
+	color: white;
+}
+.menu-3 .menu a:hover, .menu-3 .menu a.active {
+	background-color: #16785C; /* наведение */
+}
