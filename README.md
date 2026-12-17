@@ -1,35 +1,29 @@
 # Лабораторные работы, 2 курс
 
-Лабораторные по веб-разработке по разделам учебника: **HTML**, **CSS** и **JavaScript**.
+Лабораторные по веб-разработке по разделам учебника: **HTML и CSS** и **JavaScript**.
 Каждая работа открывается в браузере как отдельная страница: [https://programisst.github.io/labs-2-course/](https://programisst.github.io/labs-2-course/)
 
 ![HTML](https://img.shields.io/badge/HTML-5-e34f26) ![CSS](https://img.shields.io/badge/CSS-3-1572b6) ![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-f7df1e)
 
 ## Содержание
 
-- [HTML (1)](#html)
-- [CSS (9)](#css)
-- [JavaScript (17)](#javascript)
+- [HTML и CSS (10 работ)](#html-и-css)
+- [JavaScript (17 работ)](#javascript)
 
-## HTML
-
-| № | Тема | Исходники | Результат |
-|---|------|-----------|-----------|
-| 1 | Основы HTML | [Код](./html/Lb_1/) | [Открыть](https://programisst.github.io/labs-2-course/html/Lb_1/) |
-
-## CSS
+## HTML и CSS
 
 | № | Тема | Исходники | Результат |
 |---|------|-----------|-----------|
-| 1 | Основы CSS | [Код](./css/Lb_1/) | [Открыть](https://programisst.github.io/labs-2-course/css/Lb_1/) |
-| 2 | Селекторы CSS | [Код](./css/Lb_2/) | [Открыть](https://programisst.github.io/labs-2-course/css/Lb_2/) |
-| 3 | Оформление элементов | [Код](./css/Lb_3/) | [Открыть](https://programisst.github.io/labs-2-course/css/Lb_3/) |
-| 4 | Блочная модель | [Код](./css/Lb_4/) | [Открыть](https://programisst.github.io/labs-2-course/css/Lb_4/) |
-| 5 | Позиционирование | [Код](./css/Lb_5/) | [Открыть](https://programisst.github.io/labs-2-course/css/Lb_5/) |
-| 6 | Обтекание float | [Код](./css/Lb_6/) | [Открыть](https://programisst.github.io/labs-2-course/css/Lb_6/) |
-| 7 | Флексбоксы | [Код](./css/Lb_7/) | [Открыть](https://programisst.github.io/labs-2-course/css/Lb_7/) |
-| 8 | Гриды | [Код](./css/Lb_8/) | [Открыть](https://programisst.github.io/labs-2-course/css/Lb_8/) |
-| 9 | Макеты сайтов | [Код](./css/Lb_9/) | [Открыть](https://programisst.github.io/labs-2-course/css/Lb_9/) |
+| 1 | Основы HTML | [Код](./html-css/Lb_1/) | [Открыть](https://programisst.github.io/labs-2-course/html-css/Lb_1/) |
+| 2 | Основы CSS | [Код](./html-css/Lb_2/) | [Открыть](https://programisst.github.io/labs-2-course/html-css/Lb_2/) |
+| 3 | Селекторы CSS | [Код](./html-css/Lb_3/) | [Открыть](https://programisst.github.io/labs-2-course/html-css/Lb_3/) |
+| 4 | Оформление элементов | [Код](./html-css/Lb_4/) | [Открыть](https://programisst.github.io/labs-2-course/html-css/Lb_4/) |
+| 5 | Блочная модель | [Код](./html-css/Lb_5/) | [Открыть](https://programisst.github.io/labs-2-course/html-css/Lb_5/) |
+| 6 | Позиционирование | [Код](./html-css/Lb_6/) | [Открыть](https://programisst.github.io/labs-2-course/html-css/Lb_6/) |
+| 7 | Обтекание float | [Код](./html-css/Lb_7/) | [Открыть](https://programisst.github.io/labs-2-course/html-css/Lb_7/) |
+| 8 | Флексбоксы | [Код](./html-css/Lb_8/) | [Открыть](https://programisst.github.io/labs-2-course/html-css/Lb_8/) |
+| 9 | Гриды | [Код](./html-css/Lb_9/) | [Открыть](https://programisst.github.io/labs-2-course/html-css/Lb_9/) |
+| 10 | Макеты сайтов | [Код](./html-css/Lb_10/) | [Открыть](https://programisst.github.io/labs-2-course/html-css/Lb_10/) |
 
 ## JavaScript
 
@@ -58,12 +52,11 @@
 ## Структура
 
 ```
-html/          1 лабораторная по HTML
-css/           9 лабораторных по CSS
+html-css/      10 лабораторных по HTML и CSS
 javascript/    17 лабораторных по JavaScript
 ```
 
-В каждой папке `Lb_N` лежат `index.html` и файлы работы (`styles.css` или `script.js`, картинки). Нумерация в каждом разделе своя.
+В каждой папке `Lb_N` лежат `index.html` и файлы работы (`styles.css` или `script.js`, картинки).
 
 ## Как запустить
 
